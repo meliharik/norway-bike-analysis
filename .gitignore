@@ -1,0 +1,6 @@
+# downloaded or rebuilt by run.sh
+data/
+nordic-bikes/
+
+__pycache__/
+.DS_Store

@@ -1,0 +1,50 @@
+# Norway by city bike
+
+[![A day of rides in Oslo](docs/cover.jpg)](https://meliharik.github.io/norway-bike-analysis/)
+
+17.2 million rides in Oslo, Bergen and Trondheim since 2018: when people ride, what stops them, why half of the riders left, and how much of it a model can see coming.
+
+**[Open the page](https://meliharik.github.io/norway-bike-analysis/)** or read [all findings with the numbers behind them](FINDINGS.md).
+
+This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes), next to [Helsinki](https://github.com/meliharik/helsinki-bike-analysis) and [Tartu](https://github.com/meliharik/tartu-bike-analysis).
+
+## Some of what came out
+
+* **Football.** When Norway lost to England on 11 July 2026, 2,057 bikes left their stands in Oslo within an hour of the end. At that hour of a normal weekend it is 87. All six World Cup matches left the same mark, half time included.
+* **Who left.** From 2019 to 2023 rides under 750 metres fell by 66 to 74 percent, rides over three and a half kilometres by 39 to 60 percent. The shape points to rental scooters.
+* **Weather.** From 15 degrees down to freezing, rides fall by 32 percent in Oslo, 40 in Bergen and 45 in Trondheim, step by step. There is no temperature at which people stop.
+* **17 May.** The collapse on the national day is not a habit. The stands are locked until the afternoon.
+* **Hills.** Bikes roll down and stay there. In Bergen every ten metres of height cost a stand eight points of its balance.
+* **Prediction.** Among five guesses for where a bike is going, the right stand is there in 38 percent of the rides in Bergen, 29 in Trondheim and 19 in Oslo. Plain habit does almost all of that work.
+* **Forecast.** Hour by hour and up to a day ahead, a trained model explains 32 to 45 percent of the change at single stands, where chance alone sets a ceiling of 44 to 58. Two graphs of stands and routes change the error by less than 0.4 percent.
+
+## What is in here
+
+| Folder | Content |
+| --- | --- |
+| `docs/` | The page, served by GitHub Pages |
+| `results/` | Every number on the page as JSON |
+| `FINDINGS.md` | The text of the page and the tables behind its charts |
+| `run.sh` | From the published files to the page |
+
+The analysis itself is the Python package [`bikelab`](https://github.com/meliharik/nordic-bikes/tree/main/bikelab), which all projects share.
+
+## Run it yourself
+
+```bash
+./run.sh
+```
+
+It downloads the rides (about 17 million rows), the weather and the street maps, runs every analysis and builds the page. Plan for Python 3.11 or newer, 6 GB of memory and an evening. Everything except the forecasts takes less than an hour.
+
+## Data
+
+| Source | What | Licence |
+| --- | --- | --- |
+| [Oslo](https://oslobysykkel.no/en/open-data), [Bergen](https://bergenbysykkel.no/en/open-data) and [Trondheim Bysykkel](https://trondheimbysykkel.no/en/open-data) | Start, end and time of every ride | NLOD 2.0 |
+| [Open Meteo](https://open-meteo.com) | Hourly weather | CC BY 4.0 |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) | Streets, places, buildings, water | ODbL |
+
+The data has no information about riders and no GPS. A path on the map is the route a careful cyclist would pick between two stands. Oslo's files begin in April 2019 here. The rides end in December 2026.
+
+The code is under the MIT licence.
