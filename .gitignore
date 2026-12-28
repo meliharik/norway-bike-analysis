@@ -1,5 +1,5 @@
 # downloaded or rebuilt by run.sh
-data/
+/data/
 nordic-bikes/
 
 __pycache__/
