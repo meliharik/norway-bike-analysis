@@ -1,4 +1,4 @@
-import { $, $$, h, s, load, whenNear, num, pct, signed, clock, lines, barRows, dotRows, explained, columns, scatter, week, calendar, pick, legend, frame, tip, untip, stationMap, decode, lin, ticks, Exposure, chrome, COLOR, NAME, INK, QUIET, GREY, DAYS, MONTHS, numbers, esc } from './site.js';
+import { $, $$, h, s, load, whenNear, num, pct, signed, clock, lines, barRows, dotRows, explained, columns, scatter, week, calendar, pick, legend, frame, tip, untip, stationMap, decode, lin, ticks, Exposure, chrome, settle, COLOR, NAME, INK, QUIET, GREY, DAYS, MONTHS, numbers, esc } from './site.js';
 
 const D = await load('page.json'), C = D.cities, KEYS = ['oslo', 'bergen', 'trondheim'];
 chrome();
@@ -165,3 +165,5 @@ if ($('#fc')) {
   const S = [['place in the city', 'Place in the city'], ['what is around', 'and what is around'], ['how busy the neighbours are', 'and how busy the neighbours are'], ['the streets', 'and the streets'], ['the streets, shuffled', 'streets handed out at random']];
   dotRows($('#newcomers'), S.map(([k, n]) => ({ name: n, vs: KEYS.map(c => C[c].newcomer.steps[k].r2 * 100) })), { keys: KEYS.map(k => ({ name: NAME[k], color: COLOR[k] })), min: 0, max: 50, ticks: [0, 10, 20, 30, 40, 50], fmt: v => num(v) + '%', name: '42%' });
 }
+
+settle();
