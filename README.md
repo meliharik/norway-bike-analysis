@@ -12,9 +12,11 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 
 * **Football.** When Norway lost to England on 11 July 2026, 2,057 bikes left their stands in Oslo within an hour of the end. At that hour of a normal weekend it is 87. All six World Cup matches left the same mark, half time included.
 * **Who left.** From 2019 to 2023 rides under 750 metres fell by 66 to 74 percent, rides over three and a half kilometres by 39 to 60 percent. The shape points to rental scooters.
-* **Weather.** From 15 degrees down to freezing, rides fall by 32 percent in Oslo, 40 in Bergen and 45 in Trondheim, step by step. There is no temperature at which people stop.
+* **It was not the weather.** With the weather that is usual for its weeks, Bergen's fall from 2020 to 2026 is 79 percent instead of 81. But Oslo's best year since 2022 loses its lead, and Trondheim's jump of 2024, when the bus pass began to unlock city bikes, shrinks from 33 to 24 percent.
+* **The commute goes last.** In 2020 rush hour had 44 percent of the workday rides in Bergen, in 2026 it had 53.
+* **Weather.** From 15 degrees down to freezing, rides fall by 33 percent in Oslo, 40 in Bergen and 44 in Trondheim, step by step. There is no temperature at which people stop.
 * **17 May.** The collapse on the national day is not a habit. The stands are locked until the afternoon.
-* **Hills.** Bikes roll down and stay there. In Bergen every ten metres of height cost a stand eight points of its balance.
+* **Hills.** Bikes roll down and stay there. In Bergen every ten metres of height cost a stand eight points of its balance. On a workday 589 bikes in Oslo stand somewhere else at two in the afternoon than at five in the morning.
 * **Prediction.** Among five guesses for where a bike is going, the right stand is there in 38 percent of the rides in Bergen, 29 in Trondheim and 19 in Oslo. Plain habit does almost all of that work.
 * **Forecast.** Hour by hour and up to a day ahead, a trained model explains 32 to 45 percent of the change at single stands, where chance alone sets a ceiling of 44 to 58. Two graphs of stands and routes change the error by less than 0.4 percent.
 
@@ -22,7 +24,7 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 
 | Folder | Content |
 | --- | --- |
-| `docs/` | The four pages, served by GitHub Pages |
+| `docs/` | The four pages, served by GitHub Pages, with the table behind every chart in a folder `data` |
 | `results/` | Every number of the study as JSON |
 | `FINDINGS.md` | Everything that was found, in words, and the numbers behind it |
 | `run.sh` | From the published files to the page |

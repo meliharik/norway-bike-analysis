@@ -26,11 +26,27 @@ Oslo has since found its floor: about 1.1 million rides every year from 2023 on.
 
 Rides under 750 metres fell by 66% to 74%. Rides over three and a half kilometres fell by 39% to 60%. Evenings lost more than mornings.
 
-That is the footprint of the rental scooter, which came to these streets in the same years and is made for short, unplanned trips. The city of Bergen names the same cause.
+That is the footprint of the rental scooter, which came to these streets in the same years and is made for short, unplanned trips. The city of Bergen, too, says that the fall began with the scooters.
 
 > **What the data cannot settle**
 >
 > The pandemic, new prices and scooters all fall into the same four years. A pandemic alone would hit commutes as well as evenings, and a price rise would hit long and short rides alike, so the shape of the loss points to scooters. It does not prove it.
+
+### It was not the weather
+
+A wet summer costs rides, so a good year can simply be a dry one. I gave every year the weather that is usual for its weeks and counted again. No year in the three cities moves by more than 5%. Bergen's fall from 2020 to 2026 is 79% instead of 81%.
+
+Two stories change. Oslo's best year since 2022 loses its lead: with the usual weather 2026 has 1,128,000 rides and 2024 has 1,139,000. And Trondheim's jump of 2024, when a bus pass began to unlock city bikes, shrinks from 33% to 24%. May 2024 was five degrees warmer than May 2023.
+
+> **How this was measured**
+>
+> The model of daily rides behind the temperature curve gives every day an effect of its weather. Each day is moved to the average effect that the weather of the same weeks had in all years, and the days are added up again. The ranges come from drawing the model again and again.
+>
+> The model learns from single days. To see whether it holds for longer spells too, whole months were compared with the same months a year before and after. For every 10 rides that the model gives to the weather, the months show 9 in Bergen, 8 in Oslo and 14 in Trondheim. Some people only wait for the next dry day. That makes the true effect on a whole year smaller, not larger.
+
+### The commute goes last
+
+While the rides became fewer, the share of rush hour grew in all three cities. In Bergen it kept growing until the end, from 44% of the workday rides in 2020 to 53% in 2026. In Trondheim it reached 48% in 2023 and fell to 42%, because most of the rides that came with the bus pass start at other hours.
 
 * **1 November 2026** Bergen takes its green bikes off the street after 4.88 million rides by the city's own count. The scheme cost the city 10 to 12 million kroner a year. Electric bikes are to follow in 2027.
 * **+33%** Trondheim in 2024, the year a bus pass began to unlock city bikes. The bus company counts 87,288 rides with the pass, almost half of the total.
@@ -44,7 +60,7 @@ Trondheim runs on students. In the last weeks of August its workdays carry 58% m
 
 ## Cold is a slope, not a cliff
 
-There is no temperature at which Norwegians put the bike away. From 15 degrees down to freezing, rides fall by 32% in Oslo, 40% in Bergen and 45% in Trondheim, step by step. Above 20 degrees the gain flattens out.
+There is no temperature at which Norwegians put the bike away. From 15 degrees down to freezing, rides fall by 33% in Oslo, 40% in Bergen and 44% in Trondheim, step by step. Above 20 degrees the gain flattens out.
 
 > **How this was measured**
 >
@@ -79,9 +95,15 @@ The higher a station sits, the more bikes it loses. In Bergen every ten metres o
 
 So the bikes have to be carried. For every hundred rides, trucks in Oslo move at least 12 bikes and at most 17.
 
+A stand can lose bikes month after month only if somebody brings new ones. So a stand far from even is also one that the trucks visit. In Bergen the riders themselves bring back what they take at 45% of the stands, within one bike of a hundred, in Trondheim at 29% and in Oslo at 20%.
+
 > **How the truck work was bounded**
 >
 > The lower number only undoes drift that never cancels out over the season. The upper number puts every station back to its morning level each night. What the operator really does lies between the two.
+
+### A tide that turns after lunch
+
+On an average workday 589 bikes in Oslo stand somewhere else at 14:00 than at five in the morning. In Bergen it is 89 at 13:00, in Trondheim 75 at 13:00. In Oslo they roll from the north and east into the old centre and to the harbour, in Bergen they gather around the university. Until midnight most of them are back.
 
 ## Tell me your hours and I tell you what you are
 
@@ -184,44 +206,44 @@ Rides of less than a minute, and rides of less than three minutes back to the sa
 
 ### Oslo by year
 
-| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 2,210,160 | 254 | 249 | 8,876 | 8.6 | 47% | 64% | 1.7% |
-| 2020 | 1,672,316 | 255 | 287 | 5,826 | 9.6 | 45% | 67% | 1.6% |
-| 2021 | 1,403,122 | 262 | 361 | 3,885 | 9.4 | 46% | 70% | 1.5% |
-| 2022 | 1,265,166 | 269 | 359 | 3,522 | 9.1 | 49% | 68% | 1.4% |
-| 2023 | 1,108,328 | 273 | 355 | 3,119 | 9.2 | 50% | 67% | 1.4% |
-| 2024 | 1,128,887 | 274 | 353 | 3,194 | 9.3 | 50% | 70% | 1.4% |
-| 2025 | 1,103,780 | 272 | 357 | 3,090 | 9.3 | 50% | 62% | 1.4% |
-| 2026 | 1,154,126 | 278 | 346 | 3,331 | 8.9 | 47% | 71% | 1.4% |
+| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips | Rides with the usual weather | Effect of the weather |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2019 | 2,210,160 | 254 | 249 | 8,876 | 8.6 | 47% | 64% | 1.7% | 2,300,000 | −3.9% |
+| 2020 | 1,672,316 | 255 | 287 | 5,826 | 9.6 | 45% | 67% | 1.6% | 1,650,000 | +1.3% |
+| 2021 | 1,403,122 | 262 | 361 | 3,885 | 9.4 | 46% | 70% | 1.5% | 1,385,000 | +1.3% |
+| 2022 | 1,265,166 | 269 | 359 | 3,522 | 9.1 | 49% | 68% | 1.4% | 1,254,000 | +0.9% |
+| 2023 | 1,108,328 | 273 | 355 | 3,119 | 9.2 | 50% | 67% | 1.4% | 1,124,000 | −1.4% |
+| 2024 | 1,128,887 | 274 | 353 | 3,194 | 9.3 | 50% | 70% | 1.4% | 1,139,000 | −0.9% |
+| 2025 | 1,103,780 | 272 | 357 | 3,090 | 9.3 | 50% | 62% | 1.4% | 1,082,000 | +2.0% |
+| 2026 | 1,154,126 | 278 | 346 | 3,331 | 8.9 | 47% | 71% | 1.4% | 1,128,000 | +2.3% |
 
 ### Bergen by year
 
-| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2018 | 101,317 | 34 | 184 | 551 | 8.5 | 46% | 58% | 3.0% |
-| 2019 | 926,939 | 89 | 361 | 2,567 | 7.8 | 45% | 64% | 2.1% |
-| 2020 | 1,054,528 | 105 | 364 | 2,896 | 8.0 | 44% | 62% | 1.9% |
-| 2021 | 647,823 | 106 | 364 | 1,780 | 8.0 | 47% | 60% | 1.3% |
-| 2022 | 532,081 | 108 | 364 | 1,462 | 8.0 | 50% | 52% | 1.2% |
-| 2023 | 465,441 | 123 | 364 | 1,279 | 7.8 | 51% | 54% | 1.5% |
-| 2024 | 400,223 | 123 | 365 | 1,096 | 7.7 | 52% | 49% | 1.6% |
-| 2025 | 298,821 | 112 | 361 | 828 | 7.9 | 53% | 51% | 1.9% |
-| 2026 | 203,804 | 108 | 305 | 668 | 7.8 | 53% | 47% | 1.9% |
+| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips | Rides with the usual weather | Effect of the weather |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2018 | 101,317 | 34 | 184 | 551 | 8.5 | 46% | 58% | 3.0% | 102,000 | −0.6% |
+| 2019 | 926,939 | 89 | 361 | 2,567 | 7.8 | 45% | 64% | 2.1% | 918,000 | +1.0% |
+| 2020 | 1,054,528 | 105 | 364 | 2,896 | 8.0 | 44% | 62% | 1.9% | 1,023,000 | +3.1% |
+| 2021 | 647,823 | 106 | 364 | 1,780 | 8.0 | 47% | 60% | 1.3% | 635,000 | +2.0% |
+| 2022 | 532,081 | 108 | 364 | 1,462 | 8.0 | 50% | 52% | 1.2% | 533,000 | −0.3% |
+| 2023 | 465,441 | 123 | 364 | 1,279 | 7.8 | 51% | 54% | 1.5% | 473,000 | −1.6% |
+| 2024 | 400,223 | 123 | 365 | 1,096 | 7.7 | 52% | 49% | 1.6% | 406,000 | −1.3% |
+| 2025 | 298,821 | 112 | 361 | 828 | 7.9 | 53% | 51% | 1.9% | 294,000 | +1.8% |
+| 2026 | 203,804 | 108 | 305 | 668 | 7.8 | 53% | 47% | 1.9% | 213,000 | −4.3% |
 
 ### Trondheim by year
 
-| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2018 | 101,377 | 52 | 197 | 515 | 7.5 | 42% | 72% | 3.0% |
-| 2019 | 353,322 | 57 | 233 | 1,516 | 7.8 | 43% | 72% | 2.0% |
-| 2020 | 136,660 | 64 | 188 | 727 | 8.4 | 44% | 67% | 1.7% |
-| 2021 | 136,240 | 68 | 233 | 585 | 8.4 | 46% | 67% | 1.8% |
-| 2022 | 148,067 | 69 | 249 | 594 | 8.4 | 47% | 64% | 1.9% |
-| 2023 | 136,467 | 73 | 242 | 563 | 8.6 | 48% | 70% | 2.0% |
-| 2024 | 181,845 | 71 | 245 | 742 | 8.6 | 44% | 78% | 2.6% |
-| 2025 | 155,483 | 72 | 245 | 635 | 8.4 | 44% | 77% | 2.3% |
-| 2026 | 196,793 | 78 | 247 | 797 | 8.1 | 42% | 76% | 2.3% |
+| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips | Rides with the usual weather | Effect of the weather |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2018 | 101,377 | 52 | 197 | 515 | 7.5 | 42% | 72% | 3.0% | 102,000 | −0.1% |
+| 2019 | 353,322 | 57 | 233 | 1,516 | 7.8 | 43% | 72% | 2.0% | 355,000 | −0.4% |
+| 2020 | 136,660 | 64 | 188 | 727 | 8.4 | 44% | 67% | 1.7% | 133,000 | +2.6% |
+| 2021 | 136,240 | 68 | 233 | 585 | 8.4 | 46% | 67% | 1.8% | 136,000 | 0.0% |
+| 2022 | 148,067 | 69 | 249 | 594 | 8.4 | 47% | 64% | 1.9% | 149,000 | −0.8% |
+| 2023 | 136,467 | 73 | 242 | 563 | 8.6 | 48% | 70% | 2.0% | 140,000 | −2.5% |
+| 2024 | 181,845 | 71 | 245 | 742 | 8.6 | 44% | 78% | 2.6% | 174,000 | +4.8% |
+| 2025 | 155,483 | 72 | 245 | 635 | 8.4 | 44% | 77% | 2.3% | 154,000 | +1.1% |
+| 2026 | 196,793 | 78 | 247 | 797 | 8.1 | 42% | 76% | 2.3% | 196,000 | +0.6% |
 
 ### Rides at each temperature, compared with 15 °C
 

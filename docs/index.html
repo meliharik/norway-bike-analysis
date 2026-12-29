@@ -16,9 +16,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Melih Arık">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Norway by city bike","description":"What 17 million rides say about the city bikes of Oslo, Bergen and Trondheim.","author":{"@type":"Person","name":"Melih Arık","url":"https://meliharik.dev/"},"dateModified":"2026-12-29","image":"https://meliharik.github.io/norway-bike-analysis/cover.jpg","mainEntityOfPage":"https://meliharik.github.io/norway-bike-analysis/","inLanguage":"en"},{"@type":"Dataset","name":"City bikes of Oslo, Bergen and Trondheim compared, 2019 to 2026","description":"The tables behind the page Norway by city bike. Rides: open data of Oslo, Bergen and Trondheim Bysykkel. Weather: Open Meteo.","url":"https://meliharik.github.io/norway-bike-analysis/","creator":{"@type":"Person","name":"Melih Arık","url":"https://meliharik.dev/"},"license":"https://data.norge.no/nlod/en/2.0","isAccessibleForFree":true,"temporalCoverage":"2018-05/2026-12","spatialCoverage":"Norway","distribution":[{"@type":"DataDownload","name":"commute.csv","encodingFormat":"text/csv","contentUrl":"https://meliharik.github.io/norway-bike-analysis/data/commute.csv"},{"@type":"DataDownload","name":"fall.csv","encodingFormat":"text/csv","contentUrl":"https://meliharik.github.io/norway-bike-analysis/data/fall.csv"},{"@type":"DataDownload","name":"hops.csv","encodingFormat":"text/csv","contentUrl":"https://meliharik.github.io/norway-bike-analysis/data/hops.csv"}]}]}</script>
 <link rel="preload" href="files/finlandica-latin-wght-normal.0e663f2c.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="files/schibsted-grotesk-latin-wght-normal.5eef0cd1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="files/page.72a2df16.css">
+<link rel="stylesheet" href="files/page.68849897.css">
 </head>
 <body>
 <svg width="0" height="0" hidden><symbol id="i-bike" viewBox="0 0 32 20"><path d="M12.600 13.400a5.600 5.600 0 1 1-11.200 0a5.600 5.600 0 1 1 11.200 0M30.600 13.400a5.600 5.600 0 1 1-11.200 0a5.600 5.600 0 1 1 11.200 0M7 13.400h7.600C16.600 10.400 19 8.300 22.500 6.600M14.600 13.400L11.700 4.600M7 13.400L12.800 7.900M9.400 4.400h4.500M25 13.400L21.700 3.300L19.300 2.600M23.200 4.600h4.900v3.500h-3.700"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.600l2.900 6.050 6.600.86-4.850 4.600 1.230 6.580L12 17.480l-5.880 3.210 1.230-6.580-4.850-4.600 6.600-.86z"/></symbol></svg>
@@ -34,23 +36,61 @@
 </header>
 <main>
 
-  <section id="open" data-part="Cities" data-doors data-way="dots">
+  <section id="open" data-part="In short" data-doors data-way="dots">
     <div class="panel">
       <h1>Norway by city bike</h1>
       <p>Three cities and 17 million rides. Pick a city, or scroll to see them side by side.</p>
+      <p class="by">By <a href="https://meliharik.dev/">Melih Arık</a>, December 2026</p>
     </div>
   </section>
-  <section id="fall" data-part="Side by side">
+  <section id="fall" data-part="In short">
     <div class="panel">
       <h2>One fall, three endings</h2>
-      <p>Within four years all three cities lost half of their rides or more. Then Oslo found its floor. Trondheim came back when the bus pass began to unlock city bikes. Bergen stopped in November 2026.</p>
+      <p>Within four years all three cities lost about half of their rides or more. Then Oslo found its floor. Trondheim came back when the bus pass began to unlock city bikes. Bergen stopped in November 2026.</p>
       <div class="bars" style="--max:55.7">
         <h3>Rides in 2026, when 2019 is 100</h3>
         <dl><div style="--v:55.7"><dt>Trondheim</dt><dd>56</dd></div><div style="--v:52.2"><dt>Oslo</dt><dd>52</dd></div><div style="--v:22"><dt>Bergen</dt><dd>22</dd></div></dl>
       </div>
+      <p class="how-line"><a class="how" href="data/fall.csv" download="norway fall.csv">Data and method</a></p>
     </div>
   </section>
-  <section id="numbers" data-part="All numbers">
+  <section id="brief" class="tall" data-part="In short">
+    <div class="panel sheet split">
+      <div>
+        <h2>Norway in four findings</h2>
+        <p>They come from every published ride in Oslo, Bergen and Trondheim since 2018. Each line leads to its chart, and under each chart are its data and its method.</p>
+      </div>
+      <ol class="finds">
+        <li><a href="#fall"><b>55%</b><span>of the rides in the three cities are gone since 2019. The weather had almost no part in it.</span></a></li>
+        <li><a href="#hops"><b>66%</b><span>of the rides under 750 metres disappeared in Oslo within four years, 72% in Bergen and 74% in Trondheim. In every city the shortest trips lost the most.</span></a></li>
+        <li><a href="#commute"><b>53%</b><span>of the workday rides in Bergen started in rush hour in 2026, up from 44% in 2020. In Trondheim the bus pass turned the same line around.</span></a></li>
+        <li><a href="#numbers"><b>37%</b><span>of the morning commute stays away in an hour of steady rain in Oslo. In Bergen and Trondheim, where it rains more often, it is 27 and 25%.</span></a></li>
+      </ol>
+    </div>
+  </section>
+  <section id="hops" data-part="Side by side">
+    <div class="panel">
+      <h2>The shorter the trip, the bigger the loss</h2>
+      <p>Three cities, and the same pattern in each. The hops around the corner lost the most. The longer the way, the smaller the loss, until it levels off after a few kilometres. Rental scooters came in these years and are made for the hops. That is a strong hint and not a proof.</p>
+      <div class="bars" style="--max:74.3">
+        <h3>Rides lost under 750 metres</h3>
+        <dl><div style="--v:66.4"><dt>Oslo</dt><dd>−66%</dd></div><div class="ref" style="--v:71.9"><dt>Bergen</dt><dd>−72%</dd></div><div class="ref" style="--v:74.3"><dt>Trondheim</dt><dd>−74%</dd></div></dl>
+      </div>
+      <p class="how-line"><a class="how" href="data/hops.csv" download="norway hops.csv">Data and method</a></p>
+    </div>
+  </section>
+  <section id="commute" data-part="Side by side">
+    <div class="panel">
+      <h2>The commute goes last</h2>
+      <p>While the rides became fewer, the part of the commute grew, in all three cities. In Bergen it kept growing until the end. In Trondheim it fell when the bus pass began to unlock bikes in 2024, because the new rides came at all hours.</p>
+      <div class="bars" style="--max:53.1">
+        <h3>Workday rides in rush hour, 2026</h3>
+        <dl><div class="ref" style="--v:53.1"><dt>Bergen</dt><dd>53%</dd></div><div style="--v:46.9"><dt>Oslo</dt><dd>47%</dd></div><div class="ref" style="--v:42.5"><dt>Trondheim</dt><dd>42%</dd></div></dl>
+      </div>
+      <p class="how-line"><a class="how" href="data/commute.csv" download="norway commute.csv">Data and method</a></p>
+    </div>
+  </section>
+  <section id="numbers" class="tall" data-part="All numbers">
     <div class="panel sheet">
       <h2>Side by side</h2>
       <div class="wide" tabindex="0" role="region" aria-label="All numbers of all cities"><table>
@@ -65,14 +105,41 @@
           <tr><th scope="row">Most rides in one hour</th><td>1,949</td><td>998</td><td>364</td></tr>
           <tr><th scope="row">Most bikes out at once</th><td>671</td><td>250</td><td>91</td></tr>
           <tr><th scope="row">Average ride</th><td>12 min</td><td>10 min</td><td>11 min</td></tr>
-          <tr><th scope="row">Average distance</th><td>2.0 km</td><td>1.7 km</td><td>1.7 km</td></tr>
+          <tr><th scope="row">The middle half of all rides</th><td>6 to 14 min</td><td>5 to 12 min</td><td>5 to 13 min</td></tr>
+          <tr><th scope="row">Average distance from stand to stand</th><td>2.0 km</td><td>1.7 km</td><td>1.7 km</td></tr>
           <tr><th scope="row">Farthest ride</th><td>12 km</td><td>10 km</td><td>7 km</td></tr>
           <tr><th scope="row">Favourite trip</th><td>5 min</td><td>8 min</td><td>2 min</td></tr>
-          <tr><th scope="row">Rides at freezing point</th><td>−33%</td><td>−40%</td><td>−44%</td></tr>
-          <tr><th scope="row">Steady rain, workday morning</th><td>−37%</td><td>−27%</td><td>−25%</td></tr>
-          <tr><th scope="row">Tomorrow explained</th><td>45%</td><td>36%</td><td>32%</td></tr>
+          <tr><th scope="row">Workday rides in rush hour, 2026</th><td>47%</td><td>53%</td><td>42%</td></tr>
+          <tr><th scope="row">Rides on a weekend day, for 100 on a workday</th><td>71</td><td>47</td><td>76</td></tr>
+          <tr><th scope="row">Rides at freezing point</th><td>−33%<small>likely 29 to 37</small></td><td>−40%<small>likely 34 to 44</small></td><td>−44%<small>likely 33 to 53</small></td></tr>
+          <tr><th scope="row">Steady rain, workday morning</th><td>−37%<small>likely 32 to 42</small></td><td>−27%<small>likely 24 to 30</small></td><td>−25%<small>likely 21 to 29</small></td></tr>
+          <tr><th scope="row">Weather effect on a year</th><td>up to 4%</td><td>up to 4%</td><td>up to 5%</td></tr>
+          <tr><th scope="row">Bikes lost of 100, ten metres higher</th><td>5<small>likely 4 to 5</small></td><td>8<small>likely 6 to 10</small></td><td>5<small>likely 4 to 6</small></td></tr>
+          <tr><th scope="row">Extra time where a street rises 1 to 1.5 m in 100</th><td>+15%<small>likely 14 to 16</small></td><td>+18%<small>likely 16 to 20</small></td><td>+18%<small>likely 16 to 20</small></td></tr>
+          <tr><th scope="row">Bikes on vans, for 100 rides</th><td>12 to 17</td><td>5 to 13</td><td>6 to 14</td></tr>
+          <tr><th scope="row">Bikes out of place on a workday</th><td>589<small>at 14:00</small></td><td>89<small>at 13:00</small></td><td>75<small>at 13:00</small></td></tr>
+          <tr><th scope="row">Tomorrow explained by the machine</th><td>45%</td><td>36%</td><td>31%</td></tr>
+          <tr><th scope="row">By the usual day</th><td>37%</td><td>32%</td><td>27%</td></tr>
+          <tr><th scope="row">The most that is possible</th><td>58%</td><td>44%</td><td>47%</td></tr>
         </tbody>
       </table></div>
+    </div>
+  </section>
+  <section id="method" class="tall" data-part="All numbers">
+    <div class="panel sheet split">
+      <div>
+        <h2>How this was made</h2>
+        <p>Everything here can be checked and done again. The code, the tables and the findings are public.</p>
+        <p class="links"><a href="https://github.com/meliharik/nordic-bikes">Code</a><a href="https://github.com/meliharik/norway-bike-analysis/tree/main/docs/data">All tables</a><a href="https://github.com/meliharik/norway-bike-analysis/blob/main/FINDINGS.md">All findings</a></p>
+      </div>
+      <div class="told">
+        <div><h3>The data</h3><p>The open files of Oslo, Bergen and Trondheim Bysykkel have every ride: when it starts and ends, and at which stands. They have no names, no ages and no GPS. Oslo begins in April 2019, the other two in 2018.</p></div>
+        <div><h3>The same rules for all</h3><p>Exact copies, false starts, rides of more than three hours and rides without a known stand are left out in every city: of 11,183,399 published rides in Oslo 11,045,885 are left, of 4,685,125 in Bergen 4,630,977 and of 1,561,338 in Trondheim 1,546,254.</p></div>
+        <div><h3>Counted and estimated</h3><p>Rides, days, hours and stands are plain counts. What rain, cold and height do is an estimate from comparisons, and it comes with a likely range. In 19 of 20 such studies the range would hold the true value.</p></div>
+        <div><h3>What it cannot say</h3><p>Who the riders are, why they ride and which streets they take. And two things that go together are not always cause and effect. Where I give a reason, the text says how sure it is.</p></div>
+        <div><h3>Use it</h3><p>Take the numbers, charts and tables, also for a newspaper, and link to this page. The rides are published under <a href="https://data.norge.no/nlod/en/2.0">NLOD 2.0</a>. If you find a mistake, <a href="https://github.com/meliharik/norway-bike-analysis/issues">write to me on GitHub</a>.</p></div>
+        <div><h3>Who made it</h3><p><a href="https://meliharik.dev/">Melih Arık</a>, software engineer and master's student at the University of Tartu. The forecasts belong to my thesis. This is not a page of the cities or of the operators.</p></div>
+      </div>
     </div>
   </section>
 
@@ -88,7 +155,29 @@
   </div>
 </section>
 </main>
-<script type="application/json" id="data">{"fall":[["Oslo",[[2019,100,2210160],[2020,75.7,1672316],[2021,63.5,1403122],[2022,57.2,1265166],[2023,50.1,1108328],[2024,51.1,1128887],[2025,49.9,1103780],[2026,52.2,1154126]]],["Bergen",[[2019,100,926939],[2020,113.8,1054528],[2021,69.9,647823],[2022,57.4,532081],[2023,50.2,465441],[2024,43.2,400223],[2025,32.2,298821],[2026,22,203804]]],["Trondheim",[[2019,100,353322],[2020,38.7,136660],[2021,38.6,136240],[2022,41.9,148067],[2023,38.6,136467],[2024,51.5,181845],[2025,44,155483],[2026,55.7,196793]]]],"names":["Oslo","Bergen","Trondheim"],"photos":{"oslo_open":{"w":1700,"h":1590,"box":[0,0.05,0.9,0.95],"phone":[0,0.05,0.8,0.95],"focus":[0.42,0.55]},"bergen_open":{"w":2200,"h":1395,"box":[0.12,0.05,0.95,0.98],"phone":[0.15,0.05,0.82,0.98],"focus":[0.42,0.62]},"trondheim_open":{"w":1920,"h":1400,"box":[0.15,0.2,0.95,0.95],"phone":[0.2,0.2,0.85,0.95],"focus":[0.47,0.62]},"star_lamp":{"w":2200,"h":1464,"box":[0.1,0.1,0.95,0.98],"phone":[0.25,0.1,0.95,0.98],"focus":[0.56,0.35]}}}</script>
-<script type="module" src="files/page.109b6173.js"></script>
+<dialog id="note" aria-label="Data and method">
+  <form method="dialog"><button aria-label="Close"></button></form>
+  <div class="body"></div>
+</dialog>
+<template id="n-fall"><h2></h2><h3>What it shows</h3>
+<p>Rides in each year, when the year 2019 is 100.</p>
+<h3>How it was measured</h3>
+<p>All rides that are left after the same cleaning. The files of Oslo begin in April 2019, so its first year misses a winter in which few people ride. In Bergen the year 2026 ends with the bikes, in November.</p>
+<h3>Good to know</h3>
+<p>The weather moved no year by more than 5%. With the usual weather the numbers for 2026 are 55 in Trondheim, 49 in Oslo and 23 in Bergen.</p><h3>The numbers</h3><p class="row"><a class="alt csv" download="norway fall.csv">Download the table</a><a class="alt" href="https://github.com/meliharik/nordic-bikes/blob/main/site/make/compare.py" target="_blank" rel="noopener">See the code</a></p><div class="table" tabindex="0" role="region" aria-label="Table"></div></template>
+<template id="n-hops"><h2></h2><h3>What it shows</h3>
+<p>How many rides of each length were gone in 2023, compared with 2019.</p>
+<h3>How it was measured</h3>
+<p>Only stands that were used in both years count, and only months with rides in both. Length is the way through the streets between the two stands. Rides back to the same stand are left out.</p>
+<h3>Good to know</h3>
+<p>The pandemic, new prices and work from home came in the same years. They could make all rides fewer, but it is hard to see why they should take the short ones first. Scooters would.</p><h3>The numbers</h3><p class="row"><a class="alt csv" download="norway hops.csv">Download the table</a><a class="alt" href="https://github.com/meliharik/nordic-bikes/blob/main/bikelab/stories.py" target="_blank" rel="noopener">See the code</a></p><div class="table" tabindex="0" role="region" aria-label="Table"></div></template>
+<template id="n-commute"><h2></h2><h3>What it shows</h3>
+<p>The share of workday rides that start in rush hour, six to nine and three to six.</p>
+<h3>How it was measured</h3>
+<p>All workdays of each year. A rising line means that the other rides fell faster than the commute, not that more people commute.</p>
+<h3>Good to know</h3>
+<p>The share is a sign and not a count. Nobody asked the riders where they were going.</p><h3>The numbers</h3><p class="row"><a class="alt csv" download="norway commute.csv">Download the table</a><a class="alt" href="https://github.com/meliharik/nordic-bikes/blob/main/bikelab/describe.py" target="_blank" rel="noopener">See the code</a></p><div class="table" tabindex="0" role="region" aria-label="Table"></div></template>
+<script type="application/json" id="data">{"fall":[["Oslo",[[2019,100,2210160],[2020,75.66,1672316],[2021,63.49,1403122],[2022,57.24,1265166],[2023,50.15,1108328],[2024,51.08,1128887],[2025,49.94,1103780],[2026,52.22,1154126]]],["Bergen",[[2019,100,926939],[2020,113.76,1054528],[2021,69.89,647823],[2022,57.4,532081],[2023,50.21,465441],[2024,43.18,400223],[2025,32.24,298821],[2026,21.99,203804]]],["Trondheim",[[2019,100,353322],[2020,38.68,136660],[2021,38.56,136240],[2022,41.91,148067],[2023,38.62,136467],[2024,51.47,181845],[2025,44.01,155483],[2026,55.7,196793]]]],"rush":[["Oslo",[[2019,47.06],[2020,45.09],[2021,46.28],[2022,48.82],[2023,49.68],[2024,50.01],[2025,49.57],[2026,46.91]]],["Bergen",[[2019,44.85],[2020,43.89],[2021,46.74],[2022,49.76],[2023,51.29],[2024,52.35],[2025,52.54],[2026,53.11]]],["Trondheim",[[2019,42.96],[2020,44.3],[2021,45.52],[2022,47.36],[2023,48.17],[2024,44.23],[2025,44.43],[2026,42.49]]]],"hops":[["Oslo",[[0.001,0.75,-66.42],[0.75,1.25,-62.82],[1.25,1.75,-57.53],[1.75,2.5,-52.71],[2.5,3.5,-43.61],[3.5,5,-39.15],[5,20,-39.9]]],["Bergen",[[0.001,0.75,-71.86],[0.75,1.25,-66.96],[1.25,1.75,-62.84],[1.75,2.5,-61.42],[2.5,3.5,-59.5],[3.5,5,-55.14],[5,20,-55.25]]],["Trondheim",[[0.001,0.75,-74.25],[0.75,1.25,-72.16],[1.25,1.75,-68.66],[1.75,2.5,-67.75],[2.5,3.5,-60],[3.5,5,-60.18],[5,20,-61.44]]]],"names":["Oslo","Bergen","Trondheim"],"photos":{"oslo_open":{"w":1700,"h":1590,"box":[0,0.05,0.9,0.95],"phone":[0,0.05,0.8,0.95],"focus":[0.42,0.55]},"bergen_open":{"w":2200,"h":1395,"box":[0.12,0.05,0.95,0.98],"phone":[0.15,0.05,0.82,0.98],"focus":[0.42,0.62]},"trondheim_open":{"w":1920,"h":1400,"box":[0.15,0.2,0.95,0.95],"phone":[0.2,0.2,0.85,0.95],"focus":[0.47,0.62]},"star_lamp":{"w":2200,"h":1464,"box":[0.1,0.1,0.95,0.98],"phone":[0.25,0.1,0.95,0.98],"focus":[0.56,0.35]}}}</script>
+<script type="module" src="files/page.117f6016.js"></script>
 </body>
 </html>
