@@ -2,390 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Norway by city bike</title>
-<meta name="description" content="17.2 million rides in Oslo, Bergen and Trondheim: when people ride, what stops them, and how much of it a model can see coming.">
+<meta name="description" content="What 17 million rides say about the city bikes of Oslo, Bergen and Trondheim.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Norway by city bike">
-<meta property="og:description" content="17.2 million rides in Oslo, Bergen and Trondheim: when people ride, what stops them, and how much of it a model can see coming.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'/%3E%3Cpath transform='translate(0 5.500)' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round' d='M12.6 13.4a5.6 5.6 0 1 1-11.2 0a5.6 5.6 0 1 1 11.2 0M30.6 13.4a5.6 5.6 0 1 1-11.2 0a5.6 5.6 0 1 1 11.2 0M7 13.4h7.600C16.600 10.400 19 8.300 22.500 6.600M14.600 13.400L11.700 4.600M7 13.400L12.800 7.900M9.400 4.400h4.500M25 13.400L21.700 3.300L19.300 2.600'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://meliharik.github.io/norway-bike-analysis/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://meliharik.github.io/norway-bike-analysis/">
+<meta property="og:title" content="Norway by city bike">
+<meta property="og:description" content="What 17 million rides say about the city bikes of Oslo, Bergen and Trondheim.">
 <meta property="og:image" content="https://meliharik.github.io/norway-bike-analysis/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://meliharik.github.io/norway-bike-analysis/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%232d69de'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/finlandica-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=903ae436">
-<script type="module" src="page.js?v=903ae436"></script>
+<link rel="preload" href="files/finlandica-latin-wght-normal.0e663f2c.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="files/schibsted-grotesk-latin-wght-normal.5eef0cd1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="files/page.7b428bf2.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to the findings</a>
-<header class="bar">
-  <a class="home" href="https://meliharik.github.io/nordic-bikes/">Nordic bikes</a>
-  <a href="https://meliharik.github.io/norway-bike-analysis/" aria-current="page">Norway</a>
-  <a href="https://meliharik.github.io/helsinki-bike-analysis/">Helsinki</a>
-  <a href="https://meliharik.github.io/tartu-bike-analysis/">Tartu</a>
-  <button class="contents" type="button" aria-expanded="false" aria-controls="toc">Contents</button>
+<svg width="0" height="0" hidden><symbol id="i-bike" viewBox="0 0 32 20"><path d="M12.600 13.400a5.600 5.600 0 1 1-11.200 0a5.600 5.600 0 1 1 11.200 0M30.600 13.400a5.600 5.600 0 1 1-11.200 0a5.600 5.600 0 1 1 11.200 0M7 13.400h7.600C16.600 10.400 19 8.300 22.500 6.600M14.600 13.400L11.700 4.600M7 13.400L12.800 7.900M9.400 4.400h4.500M25 13.400L21.700 3.300L19.300 2.600M23.200 4.600h4.900v3.500h-3.700"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.600l2.900 6.050 6.600.86-4.850 4.600 1.230 6.580L12 17.480l-5.880 3.210 1.230-6.580-4.850-4.600 6.600-.86z"/></symbol></svg>
+<div id="photos"><img data-id="star_lamp" alt="A cyclist with a lamp on the helmet looks at the stars" width="2200" height="1464" src="files/star_lamp.dc7afb6f.webp" srcset="files/star_lamp-s.369184e7.webp 1100w, files/star_lamp.dc7afb6f.webp 2200w" sizes="(max-width: 860px) 190vw, 130vw" fetchpriority="low" decoding="async"><div class="shade"></div></div>
+<nav id="doors" aria-label="Cities"><a href="oslo/" data-photo="oslo_open" style="--x:30%;--y:55%"><img src="files/oslo_open.98484f50.webp" srcset="files/oslo_open-s.864e2f71.webp 1100w, files/oslo_open.98484f50.webp 1700w" sizes="(max-width: 860px) 100vw, 60vw" alt="A row of blue city bikes in Oslo among yellow leaves"><div><strong>Oslo</strong><span>11.0 million rides</span></div></a><a href="bergen/" data-photo="bergen_open" style="--x:38%;--y:60%"><img src="files/bergen_open.26461392.webp" srcset="files/bergen_open-s.72d87ca6.webp 1100w, files/bergen_open.26461392.webp 2200w" sizes="(max-width: 860px) 100vw, 60vw" alt="A long row of blue city bikes in Bergen, wet from rain"><div><strong>Bergen</strong><span>4.6 million rides</span></div></a><a href="trondheim/" data-photo="trondheim_open" style="--x:38%;--y:80%"><img src="files/trondheim_open.1bc64419.webp" srcset="files/trondheim_open-s.786c5d38.webp 1100w, files/trondheim_open.1bc64419.webp 1920w" sizes="(max-width: 860px) 100vw, 60vw" alt="City bikes with red wheels at a stand in Trondheim, a green bus behind them"><div><strong>Trondheim</strong><span>1.5 million rides</span></div></a></nav>
+<div id="stage" aria-hidden="true"><canvas id="map"></canvas><canvas id="light"></canvas><div id="shade" class="shade"></div></div>
+<canvas id="over" role="img" aria-label="Charts about the city bikes of Norway. What they show is also written in the text beside them."></canvas>
+<canvas id="cut" width="1" height="1" aria-hidden="true"></canvas>
+<header>
+  <a class="home" href="#open" aria-label="Norway by city bike, back to the start"><svg aria-hidden="true"><use href="#i-bike"/></svg><span>Norway by city bike</span></a>
+  <nav aria-label="Chapters"><ol id="nav"></ol></nav>
+  <a class="give" href="https://github.com/meliharik/norway-bike-analysis" target="_blank" rel="noopener" aria-label="Give the code a star on GitHub" title="Give it a star on GitHub"><svg aria-hidden="true"><use href="#i-star"/></svg></a>
 </header>
-<nav class="toc" id="toc" aria-label="Contents"></nav>
-<main id="main">
-<section class="hero" aria-label="A day of rides in Oslo, Bergen and Trondheim">
-  <canvas aria-hidden="true"></canvas>
-<div class="heropick"></div>  <div class="say">
-    <h1>Norway by city bike</h1>
-    <p>17.2 million rides in Oslo, Bergen and Trondheim since 2018. Every line is one ride on one real day, drawn along the streets it most likely took.</p>
-  </div>
-  <div class="deck">
-    <button class="play" type="button" aria-label="Pause"></button>
-    <span class="clock">06:00</span>
-    <span class="where"></span>
-    <div class="scrub"><input type="range" min="0" max="86400" value="0" aria-label="Time of day"></div>
-  </div>
-</section>
-<section class="part" id="match">
-  <div class="lead">
-    <h2>The final whistle, written in bikes</h2>
-    <p>At 23:00 on 11 July 2026 Norway kicked off against England in Miami, and Oslo stopped riding. When extra time was over, 2,057 bikes left their stands within one hour. The same hour of a normal weekend has about 87.</p>
-    <p>All six matches of the World Cup left the same mark: a quiet city during the game, a wave at the end. Even half time shows. 45 minutes after every kick off the rides pick up for a moment.</p>
-  </div>
-  <figure>
-    <h3>Rides every quarter of an hour around each Norway match, Oslo</h3>
-    <p class="sub">The grey field is the match. The dotted line is the usual level for that weekday and clock time.</p>
-    <div class="three keep" id="matches"></div>
-    <details class="more"><summary>Why the bike, at two in the morning</summary><div>
-      <p>City bikes used to lock at one in the morning. From 11 June, the first day of the tournament, the data has rides at every hour. Oslo also let bars pour through the night until the final, and rental scooters are switched off from 23:00 to 05:00. For a few weeks the city bike was the only small vehicle left at closing time.</p>
-      <p>The usual level is the median of the same weekday in the weeks around it, without match days. For the match against Senegal, which ended at four in the morning, that level is 9 rides an hour. There were 1,027.</p>
-    </div></details>
-  </figure>
-</section>
+<main>
 
-<section class="part" id="years">
-  <div class="split">
-    <div class="words">
-      <h2>Half the riders left after 2019</h2>
-      <p>Oslo made 2.2 million rides in its first season and 1.1 million four years later. Trondheim lost 61% in a single year. Bergen kept growing until 2020, then fell to 203,804 rides in 2026, its last season.</p>
-      <p>Oslo has since found its floor: about 1.1 million rides every year from 2023 on.</p>
+  <section id="open" data-part="Cities" data-doors>
+    <div class="panel">
+      <h1>Norway by city bike</h1>
+      <p>Three cities and 17 million rides. Pick a city, or scroll to see them side by side.</p>
     </div>
-    <figure>
-      <h3>Rides on every day since the start</h3>
-      <div class="pickrow" id="calpick"></div>
-      <div id="calendar"></div>
-      <figcaption>Brighter means more rides. Dark columns are days without service: Trondheim closes in winter, Oslo did until 2020.</figcaption>
-    </figure>
-  </div>
-  <div class="split flip">
-    <figure>
-      <h3>Rides in 2023 compared with 2019, by distance</h3>
-      <p class="sub">Only stations that were open in both years, only months that both years share.</p>
-      <div class="plot" id="left"></div>
-    </figure>
-    <div class="words">
-      <h2>It was the short hops that left</h2>
-      <p>Rides under 750 metres fell by 66% to 74%. Rides over three and a half kilometres fell by 39% to 60%. Evenings lost more than mornings.</p>
-      <p>That is the footprint of the rental scooter, which came to these streets in the same years and is made for short, unplanned trips. The city of Bergen names the same cause.</p>
-<details class="more"><summary>What the data cannot settle</summary><div><p>The pandemic, new prices and scooters all fall into the same four years. A pandemic alone would hit commutes as well as evenings, and a price rise would hit long and short rides alike, so the shape of the loss points to scooters. It does not prove it.</p></div></details>    </div>
-  </div>
-  <dl class="facts" style="margin-top:clamp(56px,6vw,90px)">
-    <div><dd>1 November 2026</dd><dt>Bergen takes its green bikes off the street after 4.88 million rides by the city's own count. The scheme cost the city 10 to 12 million kroner a year. Electric bikes are to follow in 2027.</dt></div>
-    <div><dd>+33%</dd><dt>Trondheim in 2024, the year a bus pass began to unlock city bikes. The bus company counts 87,288 rides with the pass, almost half of the total.</dt></div>
-    <div><dd>44% to 53%</dd><dt>Share of Bergen's workday rides that fall in rush hour, 2020 and 2026. As casual riders went, the commute is what stayed.</dt></div>
-  </dl>
-</section>
-
-<section class="part" id="week">
-  <div class="split">
-    <div class="words">
-      <h2>A commuting machine that sleeps in on Saturday</h2>
-      <p>In all three cities the week has the same skeleton: a sharp peak at eight, a wider one at four. Bergen is the strictest. A weekend day there carries 47% of a workday, in Trondheim 76%.</p>
-      <p>Trondheim runs on students. In the last weeks of August its workdays carry 58% more rides than at the start of the month. In Oslo the same step is 10%.</p>
+  </section>
+  <section id="fall" data-part="Side by side">
+    <div class="panel">
+      <h2>One fall, three endings</h2>
+      <p>Within four years all three cities lost half of their rides or more. Then Oslo found its floor. Trondheim came back when the bus pass began to unlock city bikes. Bergen stopped in November 2026.</p>
+      <div class="bars" style="--max:55.7">
+        <h3>Rides in 2026, when 2019 is 100</h3>
+        <dl><div style="--v:55.7"><dt>Trondheim</dt><dd>56</dd></div><div style="--v:52.2"><dt>Oslo</dt><dd>52</dd></div><div style="--v:22"><dt>Bergen</dt><dd>22</dd></div></dl>
+      </div>
     </div>
-    <figure>
-      <h3>Rides by hour and weekday</h3>
-      <div class="pickrow" id="weekpick"></div>
-      <div id="weekgrid"></div>
-    </figure>
-  </div>
-  <div class="pair">
-    <figure><h3>Share of a day's rides in each hour, workdays</h3><div class="plot" id="workday"></div></figure>
-    <figure><h3>Workday rides through late summer</h3><p class="sub">First week of August is 100. Median of the years 2021 to 2026.</p><div class="plot" id="term"></div></figure>
-  </div>
-</section>
-
-<section class="part" id="weather">
-  <div class="lead">
-    <h2>Cold is a slope, not a cliff</h2>
-    <p>There is no temperature at which Norwegians put the bike away. From 15 degrees down to freezing, rides fall by 32% in Oslo, 40% in Bergen and 45% in Trondheim, step by step. Above 20 degrees the gain flattens out.</p>
-  </div>
-  <div class="pair">
-    <figure><h3>Rides at each temperature, compared with 15 degrees</h3><div class="plot" id="temp"></div>
-<details class="more"><summary>How this was measured</summary><div><p>A Poisson model of daily rides with smooth curves for temperature, rain and wind, plus weekday, holidays, fresh snow, clouds and daylight. Every half month of every year gets its own level, so a warm day is only compared with colder days at most two weeks away. Bands are 95 percent intervals that allow for runs of similar days.</p>
-      <p>Snow enters as snowfall over three days. Snow depth from the weather grid was tried first and dropped, because the grid cells of Oslo and Trondheim include forest that stays white for weeks after the streets are clear.</p></div></details>    </figure>
-    <figure><h3>Rides by rainfall over the day, compared with a dry day</h3><div class="plot" id="rain"></div></figure>
-  </div>
-  <div class="split">
-    <div class="words">
-      <h2>Commuters get wet, Saturday stays home</h2>
-      <p>The same rain costs 37% of the rides on a workday morning in Oslo and 47% on a weekend afternoon. In Bergen, where it rains most, the morning loss is only 27%.</p>
-      <p>Riders also see it coming. The dip starts two hours before the first drop.</p>
+  </section>
+  <section id="numbers" data-part="All numbers">
+    <div class="panel sheet">
+      <h2>Side by side</h2>
+      <div class="wide" tabindex="0" role="region" aria-label="All numbers of all cities"><table>
+        <thead><tr><td></td><th scope="col"><a href="oslo/">Oslo</a><small>2019 to 2026</small></th><th scope="col"><a href="bergen/">Bergen</a><small>2018 to 2026</small></th><th scope="col"><a href="trondheim/">Trondheim</a><small>2018 to 2026</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Rides</th><td>11,045,885</td><td>4,630,977</td><td>1,546,254</td></tr>
+          <tr><th scope="row">Stands, last season</th><td>278</td><td>108</td><td>78</td></tr>
+          <tr><th scope="row">Average day</th><td>4,281</td><td>1,556</td><td>748</td></tr>
+          <tr><th scope="row">Busiest day</th><td>17,666<small>27 Aug 2019</small></td><td>11,296<small>18 Jun 2020</small></td><td>3,527<small>27 Aug 2019</small></td></tr>
+          <tr><th scope="row">Quietest day</th><td>34<small>1 Jan 2024</small></td><td>10<small>5 Jan 2025</small></td><td>25<small>3 Apr 2022</small></td></tr>
+          <tr><th scope="row">Busiest hour</th><td>16:00</td><td>15:00</td><td>16:00</td></tr>
+          <tr><th scope="row">Most rides in one hour</th><td>1,949</td><td>998</td><td>364</td></tr>
+          <tr><th scope="row">Most bikes out at once</th><td>671</td><td>250</td><td>91</td></tr>
+          <tr><th scope="row">Average ride</th><td>12 min</td><td>10 min</td><td>11 min</td></tr>
+          <tr><th scope="row">Average distance</th><td>2.0 km</td><td>1.7 km</td><td>1.7 km</td></tr>
+          <tr><th scope="row">Farthest ride</th><td>12 km</td><td>10 km</td><td>7 km</td></tr>
+          <tr><th scope="row">Favourite trip</th><td>5 min</td><td>8 min</td><td>2 min</td></tr>
+          <tr><th scope="row">Rides at freezing point</th><td>−33%</td><td>−40%</td><td>−44%</td></tr>
+          <tr><th scope="row">Steady rain, workday morning</th><td>−37%</td><td>−27%</td><td>−25%</td></tr>
+          <tr><th scope="row">Tomorrow explained</th><td>45%</td><td>36%</td><td>32%</td></tr>
+        </tbody>
+      </table></div>
     </div>
-    <div>
-      <figure>
-        <h3>Rides lost in steady rain, by moment of the week</h3>
-        <p class="sub">Each rainy hour against dry hours at the same time of the week, up to four weeks away. Steady means 0.5 to 1.5 mm an hour.</p>
-        <div id="moments"></div>
-      </figure>
-      <figure style="margin-top:56px"><h3>Rides around the hour when rain begins</h3><div class="plot" id="spell"></div></figure>
-    </div>
-  </div>
-  <figure>
-    <h3>How much of the change from day to day can be explained</h3>
-    <div id="explained" style="max-width:900px"></div>
-    <figcaption>Weekdays and holidays first, then weather on top. The rest is everything the model does not know: events, news, strikes, chance.</figcaption>
-  </figure>
-</section>
+  </section>
 
-<section class="part" id="odd">
-  <div class="split">
-    <div class="words">
-      <h2>On 17 May the bikes are locked</h2>
-      <p>On the national day rides seem to collapse, as if everybody walked in the parade. The hours tell a different story: until two, three or five in the afternoon, depending on the city, next to nothing moves. The stands are closed. In 2019, 2025 and 2026 Oslo kept them shut all day.</p>
-      <p>In 2020 and 2021 the pandemic cancelled the parades and the stands stayed open. Only those years show what riders do when they have the choice.</p>
-    </div>
-    <figure>
-      <h3>Rides per hour on 17 May</h3>
-      <div class="pickrow" id="maypick"></div>
-      <div id="may"></div>
-    </figure>
-  </div>
-  <div class="split flip">
-    <div>
-      <h3 style="margin-bottom:14px">Days the model did not see coming</h3>
-      <ul class="days">
-        <li><time datetime="2019-04-06">6 April 2019</time><span class="x">+117%</span><p>Bergen, 6,020 rides on the first warm weekend. The median ride took 16 minutes instead of 8 and three times as many ended where they began. People were out for the ride itself.</p></li>
-        <li><time datetime="2019-04-18">18 April 2019</time><span class="x">0 rides</span><p>Bergen and Trondheim both go silent at 06:00 and come back at 13:00. Oslo limps until nine. The three cities ran on one supplier's platform.</p></li>
-        <li><time datetime="2019-11-11">11 November 2019</time><span class="x">−57%</span><p>Oslo, nine centimetres of fresh snow in three days.</p></li>
-        <li><time datetime="2019-12-06">6 December 2019</time><span class="x">0 rides</span><p>Bergen, normal until nine in the morning, then nothing until midnight. A fault, not a mood.</p></li>
-        <li><time datetime="2020-03-21">21 March 2020</time><span class="x">+91%</span><p>Bergen, second weekend of lockdown. With everything closed, the bike was somewhere to go.</p></li>
-        <li><time datetime="2021-11-30">30 November 2021</time><span class="x">−64%</span><p>Oslo, a dusting of snow on frozen ground at minus four degrees.</p></li>
-        <li><time datetime="2022-03-31">31 March 2022</time><span class="x">+87%</span><p>Oslo, the last of three cold weekdays with far too many rides at every hour. I found no reason. It stays on the list for honesty.</p></li>
-        <li><time datetime="2023-08-15">15 August 2023</time><span class="x">+101%</span><p>Trondheim, the week the university starts.</p></li>
-      </ul>
-    </div>
-    <figure>
-      <h3>What a holiday does to rides</h3>
-      <p class="sub">Against a normal day of the same weekday, season and weather.</p>
-      <div id="holidays"></div>
-      <figcaption>Outage days are left out. Labour Day is the one holiday that people in Trondheim celebrate on a bike.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="part" id="hills">
-  <div class="split">
-    <div class="words">
-      <h2>Bikes roll downhill and stay there</h2>
-      <p>The higher a station sits, the more bikes it loses. In Bergen every ten metres of height cost a station 8.0 points of its balance, in Trondheim 5.1, in Oslo 4.7. People ride down and find another way back up.</p>
-      <p>So the bikes have to be carried. For every hundred rides, trucks in Oslo move at least 12 bikes and at most 17.</p>
-<details class="more"><summary>How the truck work was bounded</summary><div><p>The lower number only undoes drift that never cancels out over the season. The upper number puts every station back to its morning level each night. What the operator really does lies between the two.</p></div></details>    </div>
-    <figure>
-      <h3>Height of a station and its balance of arrivals and departures</h3>
-      <div class="pickrow" id="hillpick"></div>
-      <div class="plot" id="hill"></div>
-      <figcaption>One dot per station, sized by rides. Plus ten means arrivals outnumber departures by ten percent of all traffic there.</figcaption>
-    </figure>
-  </div>
-  <figure>
-    <h3>Extra time uphill, on the same pair of stations in both directions</h3>
-    <div class="plot" id="slope" style="max-width:1000px"></div>
-    <figcaption>The two directions share everything but the slope, so the gap is the price of the hill.</figcaption>
-  </figure>
-</section>
-
-<section class="part" id="stations">
-  <div class="split">
-    <div class="words">
-      <h2>Tell me your hours and I tell you what you are</h2>
-      <p>Nobody told the computer what is near a station. It only saw when bikes leave and when they arrive, and sorted the stations into five groups. In Oslo it found the offices, the homes, and four stands that belong to the beach and the museums of Bygdøy.</p>
-      <p>Filled dots gain bikes in the morning, hollow dots lose them.</p>
-<details class="more"><summary>How the groups were made</summary><div><p>K means on the square root of each station's hourly shares: departures and arrivals on workdays, departures on weekends. Five groups were set by hand. The silhouette score prefers two, homes and offices, which is correct and dull. The names are mine, given after looking at the map.</p></div></details>    </div>
-    <figure>
-      <div class="pickrow" id="typepick"></div>
-      <div class="map" id="typemap"></div>
-    </figure>
-  </div>
-  <figure>
-    <h3>Workday rhythm of each group</h3>
-    <p class="sub">Share of the day's departures and arrivals per hour.</p>
-    <div class="three keep" id="types"></div>
-  </figure>
-  <div class="split flip">
-    <figure>
-      <h3>What the busiest stations have around them</h3>
-      <p class="sub">Change in rides for one typical step up in each feature, all others held still.</p>
-      <div class="pickrow" id="demandpick"></div>
-      <div id="demand"></div>
-    </figure>
-    <div class="words">
-      <h2>Shops help. Hills do not. Most of it stays a mystery</h2>
-      <p>Counting what lies within 300 metres of a stand explains 32% of the difference between busy and quiet stations in Oslo, 44% in Bergen and 9% in Trondheim.</p>
-      <p>The numbers come from predictions for stations the model had not seen. Trondheim's small, even network gives it almost nothing to hold on to.</p>
-    </div>
-  </div>
-</section>
-
-<section class="part" id="distance">
-  <div class="split">
-    <div class="words">
-      <h2>The sweet spot is one kilometre</h2>
-      <p>Closer than that, unlocking and docking a bike is hardly worth it. Further away the pull fades, and at two and a half kilometres half of it is gone. What is on the way counts too: a route with cycling infrastructure all along draws 48% more rides in Oslo than the same distance without any, 43% more in Bergen, 26% more in Trondheim.</p>
-<details class="more"><summary>What this model holds still</summary><div><p>A gravity model with its own size for every origin and every destination, so busy stations cannot pose as good streets. Distance, climb, cycling infrastructure and main roads along the most likely route compete for the rest. Cities also build bike lanes where people already ride, so this is a link, not a promise that a new lane brings that many riders.</p></div></details>    </div>
-    <figure><h3>Pull of a destination by street distance</h3><p class="sub">Rides between two stations of the same size, best distance is 100.</p><div class="plot" id="gravity"></div></figure>
-  </div>
-  <figure>
-    <h3>What the way does to the number of rides</h3>
-    <div id="way"></div>
-  </figure>
-</section>
-
-<section class="part" id="openings">
-  <div class="split">
-    <div class="words">
-      <h2>A new stand feeds on its neighbours</h2>
-      <p>When a station opens within 400 metres, the old ones nearby lose rides: 17% in Trondheim and 9% in Oslo. In Bergen the loss is 4% and could be nothing.</p>
-      <p>It is still a gain for the city. In Oslo a new stand brings 14 rides a day and its neighbours lose 5.</p>
-    </div>
-    <figure><h3>Change at the neighbours after an opening</h3><div id="open"></div><figcaption>Four weeks before against four weeks after, compared with stations one to two and a half kilometres away over the same weeks. The thin line is the likely range.</figcaption></figure>
-  </div>
-</section>
-
-<section class="part" id="clock">
-  <div class="split">
-    <div class="words">
-      <h2>The price list hides in the ride times</h2>
-      <p>Every pass includes a set number of minutes, and riders hurry to make it. Count the rides that end just before a limit and just after, and the rule shows without reading a price list.</p>
-      <p>Trondheim changed its rule twice. The cliff stood at 45 minutes until 2019, moved to 60 in 2020, and since 2025 half an hour is the busiest edge: that is the time a bus pass includes.</p>
-    </div>
-    <figure>
-      <h3>Rides in the last five minutes before a limit, for each ride in the five minutes after</h3>
-      <div class="three" id="limits"></div>
-      <figcaption>Without any limit the ratio is about 1.2, because longer rides are always rarer.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="part act" id="ml">
-  <div class="lead">
-    <h2>The interesting part</h2>
-    <p>So far this page looked back. From here on it looks ahead: how much of a city's cycling can a model know before it happens? Everything below was learned on older rides and scored on newer ones the models had never seen.</p>
-  </div>
-</section>
-
-<section class="part" id="where" style="padding-top:clamp(70px,8vw,120px)">
-  <div class="split">
-    <div class="words">
-      <h2>Where is this bike going?</h2>
-      <p>A bike leaves its stand. Which of the 268 others will it reach? Pick a station and a time of the week. The lines show where the model sends the bike, the numbers beside the list show where riders really went in September and October 2026.</p>
-      <div id="demolist"></div>
-    </div>
-    <figure>
-      <div class="pickrow" id="demopick"></div>
-      <div class="map" id="demo"></div>
-      <div class="slide" style="margin-top:10px"><output id="slotname"></output><input class="plain" type="range" min="0" max="9" step="1" value="1" id="slot" aria-label="Time of the week"></div>
-    </figure>
-  </div>
-  <div class="split flip">
-    <figure>
-      <h3>The right station is among the first five guesses</h3>
-      <div id="destladder"></div>
-      <figcaption>Tested on 271,262 rides in Oslo, 38,749 in Bergen and 70,369 in Trondheim.</figcaption>
-    </figure>
-    <div class="words">
-      <h2>Habit does most of the work</h2>
-      <p>Blind luck would find the right station among five guesses in 1.9% of Oslo's rides. Knowing what usually leaves the stand at that hour, refreshed every night, lifts it to 18%. In Bergen it is 37%.</p>
-      <p>A neural network that also sees weather, season and distance adds between 0.4 and 1.1 points more. Most of what can be known sits in plain habit. The rest is in the rider's head.</p>
-<details class="more"><summary>How the network works</summary><div><p>Every station gets a short list of numbers for how it behaves as a start and another for how it behaves as an end. The network combines them with time, weather and the way between, and starts from the nightly habit table instead of from zero. How much weight it gets against the table was chosen on weeks before the test.</p></div></details>    </div>
-  </div>
-</section>
-
-<section class="part" id="when">
-  <div class="lead">
-    <h2>How many bikes will leave this stand?</h2>
-    <p>This is the question an operator pays for, and the subject of my thesis. The forecast below was made one day ahead, hour by hour, for the last ten days of October 2026.</p>
-  </div>
-  <figure>
-    <h3 id="fctitle">Rides per hour, forecast and reality</h3>
-    <div class="pickrow" id="fcpick"></div>
-    <div class="plot" id="fc"></div>
-  </figure>
-  <div class="split">
-    <div class="words">
-      <h2>Two graphs, hardly a difference</h2>
-      <p>What a stand usually does at this hour explains 27 to 37% of the change. A model that also sees the weather and the last hours explains 31 to 46%.</p>
-      <p>On top of that the graphs add next to nothing. Letting stands listen to the stands they trade bikes with moves the squared error by less than 0.4%, a second graph of the routes between them, with climbs, bike lanes and traffic, by less than 0.3%. Only the second graph in Bergen is clear of chance, and it is worth 0.2%.</p>
-      <p>The dashed line marks the ceiling. A stand in Trondheim sees 0.8 rides an hour, so 53% of the change is single people deciding to ride or not. No model can know that.</p>
-      <p>What the two graphs are, how they learn, and what they say about bike lanes is on the <a href="https://meliharik.github.io/nordic-bikes/#graphs">page about all five cities</a>.</p>
-    </div>
-    <figure>
-      <h3>Share of the change between hours and stations that each forecast explains</h3>
-      <div class="three" id="ladder"></div>
-      <figcaption>Average over 1, 3, 6 and 24 hours ahead, five weeks of testing, three training runs for each network.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="part" id="newcomer">
-  <div class="split flip">
-    <figure>
-      <h3>How well an unseen station's demand can be guessed</h3>
-      <p class="sub">Explained difference between stations as one kind of knowledge after another is added.</p>
-      <div id="newcomers"></div>
-    </figure>
-    <div class="words">
-      <h2>Do the streets know something the station does not?</h2>
-      <p>A station with a history carries its streets inside its own numbers. A station that does not exist yet has only its surroundings. If bike lanes matter for forecasting, this is where it should show.</p>
-      <p>In Oslo it does, a little: bike lanes and traffic around the stand add 2.6 points, likely between 0.4 and 4.9. The same numbers handed out at random add nothing. In Bergen the gain cannot be told from zero, and in Trondheim 75 stations are too few to learn from.</p>
-    </div>
-  </div>
-</section>
-
-<section class="part" id="method">
-  <div class="lead"><h2>How it was made</h2></div>
-  <div class="split">
-    <div class="words">
-      <p>The rides are the open data of Oslo, Bergen and Trondheim Bysykkel: start, end and time of every trip, without any information about the rider. Weather is hourly from Open Meteo, streets and places are from OpenStreetMap, heights from open terrain tiles.</p>
-      <p>There is no GPS in this data. Wherever a page shows a path, it is the route a careful cyclist would pick between the two stands.</p>
-      <p>Rides of less than a minute, and rides of less than three minutes back to the same stand, are false starts and were removed. So were rides over three hours and trips to test stations.</p>
-    </div>
-    <figure>
-      <h3>From the published files to the rides on this page</h3>
-      <div class="scroll" style="max-height:none"><table><thead><tr><th></th><th class="n">Oslo</th><th class="n">Bergen</th><th class="n">Trondheim</th></tr></thead><tbody>
-        <tr><td>Rows published</td><td class="n">11,183,399</td><td class="n">4,685,125</td><td class="n">1,561,338</td></tr>
-        <tr><td>Published twice</td><td class="n">2,836</td><td class="n">7,512</td><td class="n">754</td></tr>
-        <tr><td>Test or unknown station</td><td class="n">0</td><td class="n">13</td><td class="n">48</td></tr>
-        <tr><td>False starts</td><td class="n">124,915</td><td class="n">43,852</td><td class="n">12,999</td></tr>
-        <tr><td>Longer than three hours</td><td class="n">9,763</td><td class="n">2,771</td><td class="n">1,283</td></tr>
-        <tr><td>Rides kept</td><td class="n">11,045,885</td><td class="n">4,630,977</td><td class="n">1,546,254</td></tr>
-        <tr><td>Silent hours in otherwise busy weeks</td><td class="n">375</td><td class="n">194</td><td class="n">243</td></tr>
-      </tbody></table></div>
-    </figure>
+<section id="star" data-part="All numbers" data-photo="star_lamp">
+  <div class="panel">
+    <h2>Don't forget the five stars</h2>
+    <a class="stars" href="https://github.com/meliharik/norway-bike-analysis" target="_blank" rel="noopener" aria-label="Give the code a star on GitHub"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></a>
+    <p>If you liked the ride, leave them on GitHub. It takes only one star per person, so yours counts for all five.</p>
+    <div class="row"><a class="go" href="https://github.com/meliharik/norway-bike-analysis" target="_blank" rel="noopener">Give a star</a><span class="key">or press <kbd>S</kbd></span></div>
+    <div class="term"><span>Shortcut for the terminal</span><code>gh api -X PUT <b>user/starred/meliharik/norway-bike-analysis</b></code><button type="button" id="copy">Copy</button></div>
+    <p class="links"><a href="https://github.com/meliharik/norway-bike-analysis/blob/main/FINDINGS.md">All findings</a><a href="https://github.com/meliharik/norway-bike-analysis">Code and data</a><a href="https://meliharik.github.io/nordic-bikes/">Other cities</a><a href="https://meliharik.dev/">Melih Arık</a></p>
+    <p class="fine">Rides: open data of Oslo, Bergen and Trondheim Bysykkel. Weather: Open Meteo. Photos, cropped and darkened: <a href="https://unsplash.com/photos/fGImEaUWFkk" target="_blank" rel="noopener">Roar Skotte</a>, <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash licence</a>; <a href="https://commons.wikimedia.org/wiki/File:Bergen_Bysykkel_-_Bicycle_02.jpg" target="_blank" rel="noopener">Wiki.cullin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; <a href="https://unsplash.com/photos/1kWE-slzbxw" target="_blank" rel="noopener">snap wander</a>, <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash licence</a>; <a href="https://unsplash.com/photos/6yZrZNBKJns" target="_blank" rel="noopener">Jan Kopřiva</a>, <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash licence</a>.</p>
   </div>
 </section>
 </main>
-<footer>
-  <div class="cols">
-    <div><p>Rides: Oslo Bysykkel, Bergen Bysykkel and Trondheim Bysykkel, Norwegian Licence for Open Government Data 2.0. Weather: Open Meteo, CC BY 4.0. Map data: OpenStreetMap contributors, ODbL.</p>
-<p>For the reasons: <a href="https://www.oslo.kommune.no/get-file/1509192/4eeb1542c87076d3abf9db35ace4019a2f2713bf54595eaa195c24fc9b022b98">Oslo's opening hours during the World Cup</a>, <a href="https://scootradar.com/nb/guider/elsparkesykkel-apningstider">scooter hours in Oslo</a>, <a href="https://www.uefa.com/european-qualifiers/news/02a6-20d1592b3f90-2ef16e2c5255-1000--norway-at-the-world-cup-2026-squad-fixtures-group-and-hi/">Norway's group matches</a>, <a href="https://www.11v11.com/matches/norway-v-england-11-july-2026-393818/">Norway against England</a>, <a href="https://www.bergen.kommune.no/hvaskjer/bymiljo/farvel-bysykkel-god-dag-elsykkel">Bergen's farewell to its bikes</a>, <a href="https://www.tu.no/nyhetsstudio/81165">what the scheme cost Bergen</a>, <a href="https://atb.no/getfile.php/13116038-1734075978/Pressemeldinger/Pressemelding_Fem%20ganger%20rundt%20ekvator%20p%C3%A5%20sykkelsetet%20med%20AtB-billett.pdf">rides with the bus pass in Trondheim</a>, <a href="https://www.atb.no/en/news-archive/free-use-of-city-bikes-with-period-ticket-in-the-atb-app">the 30 minutes it includes</a>, <a href="https://www.ntnu.edu/studies/880mvs/start-of-studies">start of term 2023</a>.</p>
-</div>
-    <div>
-      <p><a href="https://github.com/meliharik/norway-bike-analysis">Code and data notes for this page</a></p>
-      <p><a href="https://github.com/meliharik/nordic-bikes">The shared Python package</a></p>
-    </div>
-    <div>
-      <p>By <a href="https://meliharik.dev">Melih Arık</a>, University of Tartu, December 2026.</p>
-      <p>Typefaces: Finlandica from Helsinki and Schibsted Grotesk from Oslo.</p>
-    </div>
-  </div>
-</footer>
+<script type="application/json" id="data">{"fall":[["Oslo",[[2019,100,2210160],[2020,75.7,1672316],[2021,63.5,1403122],[2022,57.2,1265166],[2023,50.1,1108328],[2024,51.1,1128887],[2025,49.9,1103780],[2026,52.2,1154126]]],["Bergen",[[2019,100,926939],[2020,113.8,1054528],[2021,69.9,647823],[2022,57.4,532081],[2023,50.2,465441],[2024,43.2,400223],[2025,32.2,298821],[2026,22,203804]]],["Trondheim",[[2019,100,353322],[2020,38.7,136660],[2021,38.6,136240],[2022,41.9,148067],[2023,38.6,136467],[2024,51.5,181845],[2025,44,155483],[2026,55.7,196793]]]],"names":["Oslo","Bergen","Trondheim"],"photos":{"oslo_open":{"w":1700,"h":1590,"box":[0,0.05,0.9,0.95],"phone":[0,0.05,0.8,0.95],"focus":[0.42,0.55]},"bergen_open":{"w":2200,"h":1395,"box":[0.12,0.05,0.95,0.98],"phone":[0.15,0.05,0.82,0.98],"focus":[0.42,0.62]},"trondheim_open":{"w":1920,"h":1400,"box":[0.15,0.2,0.95,0.95],"phone":[0.2,0.2,0.85,0.95],"focus":[0.47,0.62]},"star_lamp":{"w":2200,"h":1464,"box":[0.1,0.1,0.95,0.98],"phone":[0.25,0.1,0.95,0.98],"focus":[0.56,0.35]}}}</script>
+<script type="module" src="files/page.0921cbde.js"></script>
 </body>
 </html>

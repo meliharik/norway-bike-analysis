@@ -1,10 +1,10 @@
 # Norway by city bike
 
-[![A day of rides in Oslo](docs/cover.jpg)](https://meliharik.github.io/norway-bike-analysis/)
+[![City bikes of Oslo, Bergen and Trondheim side by side](docs/cover.jpg)](https://meliharik.github.io/norway-bike-analysis/)
 
 17.2 million rides in Oslo, Bergen and Trondheim since 2018: when people ride, what stops them, why half of the riders left, and how much of it a model can see coming.
 
-**[Open the page](https://meliharik.github.io/norway-bike-analysis/)** or read [all findings with the numbers behind them](FINDINGS.md).
+**[Open the page](https://meliharik.github.io/norway-bike-analysis/)**, go straight to [Oslo](https://meliharik.github.io/norway-bike-analysis/oslo/), [Bergen](https://meliharik.github.io/norway-bike-analysis/bergen/) or [Trondheim](https://meliharik.github.io/norway-bike-analysis/trondheim/), or read [all findings with the numbers behind them](FINDINGS.md).
 
 This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes), next to [Helsinki](https://github.com/meliharik/helsinki-bike-analysis) and [Tartu](https://github.com/meliharik/tartu-bike-analysis).
 
@@ -22,9 +22,9 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 
 | Folder | Content |
 | --- | --- |
-| `docs/` | The page, served by GitHub Pages |
-| `results/` | Every number on the page as JSON |
-| `FINDINGS.md` | The text of the page and the tables behind its charts |
+| `docs/` | The four pages, served by GitHub Pages |
+| `results/` | Every number of the study as JSON |
+| `FINDINGS.md` | Everything that was found, in words, and the numbers behind it |
 | `run.sh` | From the published files to the page |
 
 The analysis itself is the Python package [`bikelab`](https://github.com/meliharik/nordic-bikes/tree/main/bikelab), which all projects share.
@@ -35,7 +35,7 @@ The analysis itself is the Python package [`bikelab`](https://github.com/melihar
 ./run.sh
 ```
 
-It downloads the rides (about 17 million rows), the weather and the street maps, runs every analysis and builds the page. Plan for Python 3.11 or newer, 6 GB of memory and an evening. Everything except the forecasts takes less than an hour.
+It downloads the rides (about 17 million rows), the weather and the street maps, runs every analysis and builds the page. Plan for Python 3.11 and Node 22 or newer, 6 GB of memory and an evening. Everything except the forecasts takes less than an hour.
 
 ## Data
 
@@ -47,4 +47,4 @@ It downloads the rides (about 17 million rows), the weather and the street maps,
 
 The data has no information about riders and no GPS. A path on the map is the route a careful cyclist would pick between two stands. Oslo's files begin in April 2019 here. The rides end in December 2026.
 
-The code is under the MIT licence.
+The code is under the MIT licence. It does not cover the photos on the page, [their authors and licences](https://github.com/meliharik/nordic-bikes/blob/main/site/photos/README.md) are listed one by one.

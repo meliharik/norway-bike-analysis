@@ -1,14 +1,14 @@
 # Norway by city bike: all findings
 
-The text of [the page](https://meliharik.github.io/norway-bike-analysis/) and the numbers behind its charts. Written by `site/findings.py` in [nordic-bikes](https://github.com/meliharik/nordic-bikes) from the result files, so it always matches them.
+17.2 million rides in Oslo, Bergen and Trondheim: when people ride, what stops them, and how much of it a model can see coming.
+
+This is the long version of [the page](https://meliharik.github.io/norway-bike-analysis/). `report/findings.py` in [nordic-bikes](https://github.com/meliharik/nordic-bikes) writes it from the result files, so its numbers always match them.
 
 ## The final whistle, written in bikes
 
 At 23:00 on 11 July 2026 Norway kicked off against England in Miami, and Oslo stopped riding. When extra time was over, 2,057 bikes left their stands within one hour. The same hour of a normal weekend has about 87.
 
 All six matches of the World Cup left the same mark: a quiet city during the game, a wave at the end. Even half time shows. 45 minutes after every kick off the rides pick up for a moment.
-
-*Chart: Rides every quarter of an hour around each Norway match, Oslo*
 
 > **Why the bike, at two in the morning**
 >
@@ -22,8 +22,6 @@ Oslo made 2.2 million rides in its first season and 1.1 million four years later
 
 Oslo has since found its floor: about 1.1 million rides every year from 2023 on.
 
-*Chart: Rides on every day since the start*
-
 ### It was the short hops that left
 
 Rides under 750 metres fell by 66% to 74%. Rides over three and a half kilometres fell by 39% to 60%. Evenings lost more than mornings.
@@ -33,8 +31,6 @@ That is the footprint of the rental scooter, which came to these streets in the 
 > **What the data cannot settle**
 >
 > The pandemic, new prices and scooters all fall into the same four years. A pandemic alone would hit commutes as well as evenings, and a price rise would hit long and short rides alike, so the shape of the loss points to scooters. It does not prove it.
-
-*Chart: Rides in 2023 compared with 2019, by distance*
 
 * **1 November 2026** Bergen takes its green bikes off the street after 4.88 million rides by the city's own count. The scheme cost the city 10 to 12 million kroner a year. Electric bikes are to follow in 2027.
 * **+33%** Trondheim in 2024, the year a bus pass began to unlock city bikes. The bus company counts 87,288 rides with the pass, almost half of the total.
@@ -46,17 +42,9 @@ In all three cities the week has the same skeleton: a sharp peak at eight, a wid
 
 Trondheim runs on students. In the last weeks of August its workdays carry 58% more rides than at the start of the month. In Oslo the same step is 10%.
 
-*Chart: Rides by hour and weekday*
-
-*Chart: Share of a day's rides in each hour, workdays*
-
-*Chart: Workday rides through late summer*
-
 ## Cold is a slope, not a cliff
 
 There is no temperature at which Norwegians put the bike away. From 15 degrees down to freezing, rides fall by 32% in Oslo, 40% in Bergen and 45% in Trondheim, step by step. Above 20 degrees the gain flattens out.
-
-*Chart: Rides at each temperature, compared with 15 degrees*
 
 > **How this was measured**
 >
@@ -64,27 +52,17 @@ There is no temperature at which Norwegians put the bike away. From 15 degrees d
 >
 > Snow enters as snowfall over three days. Snow depth from the weather grid was tried first and dropped, because the grid cells of Oslo and Trondheim include forest that stays white for weeks after the streets are clear.
 
-*Chart: Rides by rainfall over the day, compared with a dry day*
-
 ### Commuters get wet, Saturday stays home
 
 The same rain costs 37% of the rides on a workday morning in Oslo and 47% on a weekend afternoon. In Bergen, where it rains most, the morning loss is only 27%.
 
 Riders also see it coming. The dip starts two hours before the first drop.
 
-*Chart: Rides lost in steady rain, by moment of the week*
-
-*Chart: Rides around the hour when rain begins*
-
-*Chart: How much of the change from day to day can be explained*
-
 ## On 17 May the bikes are locked
 
 On the national day rides seem to collapse, as if everybody walked in the parade. The hours tell a different story: until two, three or five in the afternoon, depending on the city, next to nothing moves. The stands are closed. In 2019, 2025 and 2026 Oslo kept them shut all day.
 
 In 2020 and 2021 the pandemic cancelled the parades and the stands stayed open. Only those years show what riders do when they have the choice.
-
-*Chart: Rides per hour on 17 May*
 
 * **6 April 2019** (+117%) Bergen, 6,020 rides on the first warm weekend. The median ride took 16 minutes instead of 8 and three times as many ended where they began. People were out for the ride itself.
 * **18 April 2019** (0 rides) Bergen and Trondheim both go silent at 06:00 and come back at 13:00. Oslo limps until nine. The three cities ran on one supplier's platform.
@@ -94,8 +72,6 @@ In 2020 and 2021 the pandemic cancelled the parades and the stands stayed open. 
 * **30 November 2021** (−64%) Oslo, a dusting of snow on frozen ground at minus four degrees.
 * **31 March 2022** (+87%) Oslo, the last of three cold weekdays with far too many rides at every hour. I found no reason. It stays on the list for honesty.
 * **15 August 2023** (+101%) Trondheim, the week the university starts.
-
-*Chart: What a holiday does to rides*
 
 ## Bikes roll downhill and stay there
 
@@ -107,29 +83,19 @@ So the bikes have to be carried. For every hundred rides, trucks in Oslo move at
 >
 > The lower number only undoes drift that never cancels out over the season. The upper number puts every station back to its morning level each night. What the operator really does lies between the two.
 
-*Chart: Height of a station and its balance of arrivals and departures*
-
-*Chart: Extra time uphill, on the same pair of stations in both directions*
-
 ## Tell me your hours and I tell you what you are
 
 Nobody told the computer what is near a station. It only saw when bikes leave and when they arrive, and sorted the stations into five groups. In Oslo it found the offices, the homes, and four stands that belong to the beach and the museums of Bygdøy.
 
-Filled dots gain bikes in the morning, hollow dots lose them.
-
 > **How the groups were made**
 >
 > K means on the square root of each station's hourly shares: departures and arrivals on workdays, departures on weekends. Five groups were set by hand. The silhouette score prefers two, homes and offices, which is correct and dull. The names are mine, given after looking at the map.
-
-*Chart: Workday rhythm of each group*
 
 ### Shops help. Hills do not. Most of it stays a mystery
 
 Counting what lies within 300 metres of a stand explains 32% of the difference between busy and quiet stations in Oslo, 44% in Bergen and 9% in Trondheim.
 
 The numbers come from predictions for stations the model had not seen. Trondheim's small, even network gives it almost nothing to hold on to.
-
-*Chart: What the busiest stations have around them*
 
 ## The sweet spot is one kilometre
 
@@ -139,17 +105,11 @@ Closer than that, unlocking and docking a bike is hardly worth it. Further away 
 >
 > A gravity model with its own size for every origin and every destination, so busy stations cannot pose as good streets. Distance, climb, cycling infrastructure and main roads along the most likely route compete for the rest. Cities also build bike lanes where people already ride, so this is a link, not a promise that a new lane brings that many riders.
 
-*Chart: Pull of a destination by street distance*
-
-*Chart: What the way does to the number of rides*
-
 ## A new stand feeds on its neighbours
 
 When a station opens within 400 metres, the old ones nearby lose rides: 17% in Trondheim and 9% in Oslo. In Bergen the loss is 4% and could be nothing.
 
 It is still a gain for the city. In Oslo a new stand brings 14 rides a day and its neighbours lose 5.
-
-*Chart: Change at the neighbours after an opening*
 
 ## The price list hides in the ride times
 
@@ -157,11 +117,9 @@ Every pass includes a set number of minutes, and riders hurry to make it. Count 
 
 Trondheim changed its rule twice. The cliff stood at 45 minutes until 2019, moved to 60 in 2020, and since 2025 half an hour is the busiest edge: that is the time a bus pass includes.
 
-*Chart: Rides in the last five minutes before a limit, for each ride in the five minutes after*
-
 ## The interesting part
 
-So far this page looked back. From here on it looks ahead: how much of a city's cycling can a model know before it happens? Everything below was learned on older rides and scored on newer ones the models had never seen.
+So far this report looked back. From here on it looks ahead: how much of a city's cycling can a model know before it happens? Everything below was learned on older rides and scored on newer ones the models had never seen.
 
 ## Where is this bike going?
 
@@ -177,13 +135,9 @@ A neural network that also sees weather, season and distance adds between 0.4 an
 >
 > Every station gets a short list of numbers for how it behaves as a start and another for how it behaves as an end. The network combines them with time, weather and the way between, and starts from the nightly habit table instead of from zero. How much weight it gets against the table was chosen on weeks before the test.
 
-*Chart: The right station is among the first five guesses*
-
 ## How many bikes will leave this stand?
 
-This is the question an operator pays for, and the subject of my thesis. The forecast below was made one day ahead, hour by hour, for the last ten days of October 2026.
-
-*Chart: Rides per hour, forecast and reality*
+This is the question an operator pays for, and the subject of my thesis. The forecasts are made 1, 3, 6 and 24 hours ahead, hour by hour, and scored on the last five weeks.
 
 ### Two graphs, hardly a difference
 
@@ -193,17 +147,13 @@ On top of that the graphs add next to nothing. Letting stands listen to the stan
 
 The dashed line marks the ceiling. A stand in Trondheim sees 0.8 rides an hour, so 53% of the change is single people deciding to ride or not. No model can know that.
 
-What the two graphs are, how they learn, and what they say about bike lanes is on the [page about all five cities](https://meliharik.github.io/nordic-bikes/#graphs).
-
-*Chart: Share of the change between hours and stations that each forecast explains*
+What the two graphs are, how they learn, and what they say about bike lanes is in the [findings about all five cities](https://github.com/meliharik/nordic-bikes/blob/main/FINDINGS.md#two-graphs-of-the-same-city).
 
 ## Do the streets know something the station does not?
 
 A station with a history carries its streets inside its own numbers. A station that does not exist yet has only its surroundings. If bike lanes matter for forecasting, this is where it should show.
 
 In Oslo it does, a little: bike lanes and traffic around the stand add 2.6 points, likely between 0.4 and 4.9. The same numbers handed out at random add nothing. In Bergen the gain cannot be told from zero, and in Trondheim 75 stations are too few to learn from.
-
-*Chart: How well an unseen station's demand can be guessed*
 
 ## How it was made
 
@@ -213,7 +163,7 @@ There is no GPS in this data. Wherever a page shows a path, it is the route a ca
 
 Rides of less than a minute, and rides of less than three minutes back to the same stand, are false starts and were removed. So were rides over three hours and trips to test stations.
 
-*Chart: From the published files to the rides on this page*
+**From the published files to the rides in this report**
 
 |  | Oslo | Bergen | Trondheim |
 | --- | ---: | ---: | ---: |
@@ -225,7 +175,12 @@ Rides of less than a minute, and rides of less than three minutes back to the sa
 | Rides kept | 11,045,885 | 4,630,977 | 1,546,254 |
 | Silent hours in otherwise busy weeks | 375 | 194 | 243 |
 
-## The numbers behind the charts
+## Sources
+
+* Rides: Oslo Bysykkel, Bergen Bysykkel and Trondheim Bysykkel, Norwegian Licence for Open Government Data 2.0. Weather: Open Meteo, CC BY 4.0. Map data: OpenStreetMap contributors, ODbL.
+* For the reasons: [Oslo's opening hours during the World Cup](https://www.oslo.kommune.no/get-file/1509192/4eeb1542c87076d3abf9db35ace4019a2f2713bf54595eaa195c24fc9b022b98), [scooter hours in Oslo](https://scootradar.com/nb/guider/elsparkesykkel-apningstider), [Norway's group matches](https://www.uefa.com/european-qualifiers/news/02a6-20d1592b3f90-2ef16e2c5255-1000--norway-at-the-world-cup-2026-squad-fixtures-group-and-hi/), [Norway against England](https://www.11v11.com/matches/norway-v-england-11-july-2026-393818/), [Bergen's farewell to its bikes](https://www.bergen.kommune.no/hvaskjer/bymiljo/farvel-bysykkel-god-dag-elsykkel), [what the scheme cost Bergen](https://www.tu.no/nyhetsstudio/81165), [rides with the bus pass in Trondheim](https://atb.no/getfile.php/13116038-1734075978/Pressemeldinger/Pressemelding_Fem%20ganger%20rundt%20ekvator%20p%C3%A5%20sykkelsetet%20med%20AtB-billett.pdf), [the 30 minutes it includes](https://www.atb.no/en/news-archive/free-use-of-city-bikes-with-period-ticket-in-the-atb-app), [start of term 2023](https://www.ntnu.edu/studies/880mvs/start-of-studies).
+
+## All the numbers
 
 ### Oslo by year
 
