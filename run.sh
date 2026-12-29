@@ -9,5 +9,7 @@ python -m pip install -r requirements.txt
 python -m bikelab.sources norway data
 python -m bikelab.run oslo bergen trondheim --data data --context nordic-bikes/context --out results
 
-python nordic-bikes/report/findings.py norway --results results --out FINDINGS.md
+python nordic-bikes/site/make/city.py oslo bergen trondheim --data data --context nordic-bikes/context --results results
+python nordic-bikes/site/make/compare.py norway --results results
 (cd nordic-bikes/site && npm ci && node build.mjs norway ../../docs)
+python nordic-bikes/report/findings.py norway --results results --out FINDINGS.md
