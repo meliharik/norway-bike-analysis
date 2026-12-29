@@ -187,9 +187,11 @@ This is the question an operator pays for, and the subject of my thesis. The for
 
 ### Two graphs, hardly a difference
 
+What a stand usually does at this hour explains 27 to 37% of the change. A model that also sees the weather and the last hours explains 31 to 46%.
+
 On top of that the graphs add next to nothing. Letting stands listen to the stands they trade bikes with moves the squared error by less than 0.4%, a second graph of the routes between them, with climbs, bike lanes and traffic, by less than 0.3%. Only the second graph in Bergen is clear of chance, and it is worth 0.2%.
 
-The dashed line marks the ceiling. A stand in Trondheim sees 0.8 rides an hour, so most of the change from hour to hour is one person deciding to ride or not. No model can know that.
+The dashed line marks the ceiling. A stand in Trondheim sees 0.8 rides an hour, so 53% of the change is single people deciding to ride or not. No model can know that.
 
 What the two graphs are, how they learn, and what they say about bike lanes is on the [page about all five cities](https://meliharik.github.io/nordic-bikes/#graphs).
 

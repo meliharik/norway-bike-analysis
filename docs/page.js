@@ -10,11 +10,11 @@ const WHERE = {
   oslo: ['Oslo, Saturday 11 July 2026, the night Norway met England', [{ t: 17 * 3600, label: 'Kick off in Miami' }, { t: 19.75 * 3600, label: 'Full time', right: true }]],
   bergen: ['Bergen, Thursday 18 June 2020, the busiest day it ever had', []],
   trondheim: ['Trondheim, Tuesday 27 August 2019, the busiest day it ever had', []] };
-const hero = new Exposure($('.hero'), { seconds: 84, from: 0, layout: (w, H) => w > 900 ? [{ x: w * .3, y: 78, w: w * .66, h: H - 220 }] : [{ x: 12, y: 120, w: w - 24, h: H * .46 }] });
+const hero = new Exposure($('.hero'), { seconds: 84, layout: (w, H) => w > 900 ? [{ x: w * .3, y: 78, w: w * .66, h: H - 220 }] : [{ x: 12, y: 120, w: w - 24, h: H * .46 }] });
 cityPick('.heropick', async k => {
   $('.hero .where').textContent = WHERE[k][0];
   const [day, water] = await Promise.all([load(`day_${k}.json`), load(`water_${k}.json`)]);
-  hero.show([{ day, water, color: COLOR[k], marks: WHERE[k][1], fade: k === 'trondheim' ? .1 : .07 }]);
+  hero.show([{ day, water, color: COLOR[k], marks: WHERE[k][1], open: k === 'oslo' ? 13 : 8.5, fade: k === 'trondheim' ? .1 : .07 }]);
 });
 $('.heropick').style.cssText = '';
 $('.heropick').classList.add('pick');
