@@ -1,0 +1,6 @@
+machine_knows,explained_one_day_ahead_percent,explained_all_horizons_percent,error_removed_percent,likely_from,likely_to
+the habit,32.0,32.0,,,
+the last hours and days,32.3,34.2,0.54,-2.46,3.71
+the calendar,32.3,34.3,0.0,-0.63,0.54
+the weather,35.2,36.1,4.26,2.32,6.56
+what is around,35.0,36.0,-0.25,-0.47,-0.04

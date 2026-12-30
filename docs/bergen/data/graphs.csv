@@ -1,0 +1,261 @@
+from,to,rides,km,cycle_lane_share,traffic_stress,climb_m
+Torgallmenningen,Nykirken,1752,0.89,0.32,1.4,10
+Nykirken,Torgallmenningen,1409,0.89,0.32,1.4,8
+Torgallmenningen,C. Sundts gate,1267,1.33,0.4,1.26,12
+C. Sundts gate,Torgallmenningen,1208,1.33,0.4,1.26,15
+Kronstad bybanestopp,Studentboligene,1127,2.31,0.78,0.5,43
+Busstasjonen 1 Nord,Møllendalsplass,1007,1.71,0.72,0.6,7
+Thormøhlens gate,Florida Bybanestopp,967,0.68,0.01,1.0,12
+Florida Bybanestopp,Thormøhlens gate,786,0.68,0.01,1.0,12
+Nykirken,St. Jakobs Plass,750,1.91,0.34,1.2,13
+Østre Murallmenningen nedre,C. Sundts gate,745,0.92,0.49,1.36,9
+Møllendalsplass,Busstasjonen 1 Nord,734,1.71,0.72,0.6,8
+C. Sundts gate,Østre Murallmenningen nedre,731,0.92,0.49,1.36,10
+Damsgårdsveien 71,Frydenbø Marina,717,0.89,0.0,1.0,8
+St. Jakobs Plass,Torgallmenningen,704,1.31,0.38,0.82,10
+Torget,C. Sundts gate,697,1.45,0.31,1.73,13
+Gågaten,Nykirken,674,0.38,0.47,0.54,5
+Frydenbø Marina,Damsgårdsveien 71,669,0.89,0.0,1.0,5
+Frydenbø Marina,Damsgårdsallmenningen,667,0.73,0.0,1.0,5
+Nykirkekaien,Torgallmenningen,635,0.81,0.1,1.99,8
+Nykirken,Torget,617,1.01,0.2,2.07,4
+St. Jakobs Plass,Nykirken,614,1.91,0.34,1.2,19
+Kronstad bybanestopp,Møllendalsplass,569,1.95,0.91,0.16,37
+Damsgårdsveien 71,Damsgårdsallmenningen,567,1.59,0.0,1.0,12
+Busstasjonen 1 Nord,Damsgårdsveien 2,565,2.09,0.63,0.69,18
+Torgallmenningen,St. Jakobs Plass,565,1.31,0.38,0.82,6
+St. Jakobs Plass,Festplassen,559,0.79,0.57,0.61,1
+Busstasjonen 1 Nord,Fløen Bybanestopp,552,1.5,0.8,0.48,13
+Akvariet,Torgallmenningen,540,1.51,0.52,1.03,10
+Studentboligene,Kronstad bybanestopp,533,2.31,0.78,0.5,62
+Torgallmenningen,Nykirkekaien,526,0.81,0.1,1.99,5
+Damsgårdsallmenningen,Frydenbø Marina,524,0.73,0.0,1.0,7
+Torgallmenningen,Dreggsallmenningen Sør,521,1.24,0.11,1.84,15
+Festplassen,C. Sundts gate,518,1.59,0.28,1.68,14
+Torget,Nykirken,514,1.01,0.2,2.07,11
+Busstasjonen 1 Nord,Kronstad bybanestopp,507,2.61,0.88,0.27,60
+Torgallmenningen,Akvariet,491,1.51,0.52,1.03,19
+Thormøhlens gate,Krohnviken,489,1.11,0.63,0.78,5
+Bergen jernbanestasjon,Nykirken,488,1.47,0.14,2.22,11
+Gulating,Nykirken,482,1.11,0.18,1.9,11
+Nykirken,Småstrandgaten,480,0.93,0.22,1.78,5
+Sandviken Brygge,Torget,472,2.33,0.52,1.59,59
+Comfort Hotel Bergen,Torgallmenningen,469,0.76,0.2,1.64,7
+Permanenten,C. Sundts gate,466,1.63,0.28,1.49,20
+Damsgårdsveien 2,Busstasjonen 1 Nord,466,2.09,0.63,0.69,16
+Torgallmenningen,Comfort Hotel Bergen,464,0.76,0.2,1.64,8
+Torgallmenningen,Tollbodalmenningen,460,1.28,0.43,1.21,12
+Møllendalsplass,Gulating,459,2.54,0.76,0.44,10
+Studentboligene,Florida Bybanestopp,453,1.37,0.25,2.24,12
+Torget,Sandviken Brygge,445,2.33,0.52,1.59,60
+Gulating,Møllendalsplass,443,2.54,0.76,0.44,9
+Thormøhlens gate,Nøstetorget,440,1.54,0.12,1.1,30
+Nykirken,Bergen jernbanestasjon,435,1.47,0.14,2.22,8
+Nykirken,Gulating,434,1.11,0.18,1.9,5
+Bergen jernbanestasjon,Møllendalsplass,434,1.96,0.63,0.91,8
+Østre Murallmenningen nedre,Nykirken,434,0.48,0.43,1.71,7
+Gågaten,Torgallmenningen,434,0.9,0.11,1.59,8
+St. Jakobs Plass,Østre Murallmenningen nedre,432,1.44,0.31,1.03,11
+Solheimsgaten (ved Extra),Høyteknologisenteret,430,1.02,0.83,0.33,7
+Kronstad bybanestopp,Busstasjonen 1 Nord,429,2.61,0.88,0.27,39
+C. Sundts gate,Gulating,428,1.55,0.29,1.63,13
+Solheimsviken,Florida Bybanestopp,428,0.71,0.94,0.19,7
+Nykirken,Gågaten,428,0.38,0.47,0.54,4
+Torgallmenningen,Gågaten,424,0.9,0.11,1.59,9
+Solheimsgaten (ved Extra),Damsgårdsveien 2,424,0.64,0.32,1.58,5
+Nykirken,Østre Murallmenningen nedre,422,0.48,0.43,1.71,3
+Damsgårdsallmenningen,Damsgårdsveien 71,418,1.59,0.0,1.0,12
+Damsgårdsveien 71,Nygårdsporten,416,1.07,0.52,0.58,15
+Festplassen,St. Jakobs Plass,415,0.79,0.57,0.61,2
+AdO arena,Busstasjonen 1 Nord,415,0.9,0.51,0.96,4
+Thormøhlens gate,Damsgårdsveien 2,413,1.06,0.68,0.74,8
+Damsgårdsveien 71,Busstasjonen 1 Nord,412,1.82,0.54,0.83,16
+Dreggsallmenningen Sør,Sandviken Brygge,409,2.08,0.55,1.57,55
+Thormøhlens gate,Damsgårdsveien 71,408,0.8,0.48,1.09,8
+Damsgårdsveien,Krohnviken,406,0.82,0.48,0.52,4
+Østre Murallmenningen nedre,Tollbodalmenningen,405,0.87,0.54,1.29,9
+Damsgårdsveien 71,St. Jakobs Plass,405,1.43,0.61,0.45,15
+Busstasjonen 1 Nord,Damsgårdsveien 71,403,1.82,0.54,0.83,18
+Damsgårdsveien,Damsgårdsveien 2,399,0.77,0.54,0.46,6
+Haukeland sykehus,Thormøhlens gate,399,2.58,0.13,1.16,25
+Torget,Sandvikstorget,397,1.69,0.48,1.58,51
+Fløen Bybanestopp,Busstasjonen 1 Nord,394,1.5,0.8,0.48,5
+C. Sundts gate,Småstrandgaten,394,1.37,0.33,1.52,13
+Krohnviken,Thormøhlens gate,393,1.11,0.63,0.78,8
+Damsgårdsveien 2,Studentboligene,388,1.91,0.18,2.43,21
+Nøstetorget,Thormøhlens gate,388,1.54,0.12,1.1,32
+Bergen jernbanestasjon,Comfort Hotel Bergen,387,1.35,0.05,2.44,10
+Damsgårdsveien,Frydenbø Marina,384,0.64,0.0,1.0,6
+Fløen Bybanestopp,Høyteknologisenteret,376,1.72,0.91,0.19,11
+Solheimsviken,Torgallmenningen,376,2.48,0.66,0.49,24
+Dreggsallmenningen Nord,Torgallmenningen,375,1.12,0.12,1.83,16
+Gågaten,C. Sundts gate,374,0.83,0.52,0.79,7
+Gulating,C. Sundts gate,374,1.55,0.29,1.63,13
+Nygårdsporten,Damsgårdsveien 71,373,1.07,0.52,0.58,10
+Nygårdsporten,Nykirken,371,2.19,0.43,1.04,19
+Damsgårdsveien 2,Damsgårdsveien,368,0.77,0.54,0.46,7
+Damsgårdsveien 2,Nygårdsporten,367,1.34,0.68,0.4,15
+C. Sundts gate,Bergen jernbanestasjon,363,1.91,0.24,1.93,15
+Nykirken,Permanenten,362,1.19,0.17,1.69,11
+AdO arena,Møllendalsplass,361,1.37,0.77,0.32,7
+C. Sundts gate,Torget,361,1.45,0.31,1.73,12
+Damsgårdsveien 2,Frydenbø Marina,359,1.38,0.3,0.7,13
+Nygårdsporten,Studentboligene,359,1.57,0.29,2.14,14
+Krohnviken,Damsgårdsveien,358,0.82,0.48,0.52,7
+Torget,Nykirkekaien,353,0.93,0.0,2.65,5
+Bergen jernbanestasjon,Fløen Bybanestopp,351,1.76,0.69,0.84,13
+Torget,Tollbodalmenningen,351,1.4,0.33,1.72,13
+C. Sundts gate,Dreggsallmenningen Nord,350,2.04,0.25,1.74,24
+Frydenbø Marina,Damsgårdsveien 2,349,1.38,0.3,0.7,10
+Møllendalsplass,Bergen jernbanestasjon,348,1.96,0.63,0.91,10
+Busstasjonen 1 Nord,Thormøhlens gate,347,1.63,0.37,1.05,21
+Torget,Comfort Hotel Bergen,347,0.89,0.08,2.39,9
+Møllendalsplass,AdO arena,346,1.37,0.77,0.32,7
+Jonsvollkvartalet,St. Jakobs Plass,345,1.22,0.33,1.66,6
+Dreggsallmenningen Nord,St. Jakobs Plass,341,1.94,0.26,1.52,17
+Tollbodalmenningen,Torgallmenningen,341,1.28,0.43,1.21,15
+Akvariet,Småstrandgaten,340,1.56,0.45,1.27,8
+Sandviken Brygge,Dreggsallmenningen Sør,340,2.08,0.55,1.57,54
+Damsgårdsveien,Florida Bybanestopp,338,1.13,0.34,0.66,9
+Kristianborg bybanestopp,Kronstad bybanestopp,336,1.89,1.0,0.0,12
+Lars Hilles,Solheimsgaten (ved Extra),333,1.6,0.94,0.13,26
+Festplassen,Nykirkekaien,333,1.08,0.0,2.44,6
+Nygårdsporten,Damsgårdsveien 2,330,1.34,0.68,0.4,10
+Danmarksplass,Damsgårdsveien 2,330,0.71,0.3,1.62,4
+Dreggsallmenningen Sør,Sandvikstorget,329,1.45,0.53,1.56,47
+Nedre Korskirkeallmenning,St. Jakobs Plass,329,1.27,0.36,1.19,4
+Florida Bybanestopp,Damsgårdsveien 71,328,0.88,0.44,0.56,8
+Damsgårdsveien,Solheimsviken,328,1.4,0.45,1.06,17
+Dreggsallmenningen Sør,Torgallmenningen,325,1.24,0.11,1.84,19
+Solheimsviken,Festplassen,325,1.96,0.81,0.31,15
+Møllendalsplass,Kronstad bybanestopp,324,1.95,0.91,0.16,59
+Damsgårdsveien 2,Thormøhlens gate,323,1.06,0.68,0.74,8
+Festplassen,Akvariet,322,1.78,0.4,1.45,21
+Damsgårdsveien 71,Florida Bybanestopp,322,0.88,0.44,0.56,8
+Småstrandgaten,Nykirken,320,0.93,0.22,1.78,8
+Skutevikstorget,Torget,319,0.92,0.07,1.92,23
+St. Jakobs Plass,Dreggsallmenningen Nord,319,1.94,0.26,1.52,19
+Krohnviken,Busstasjonen 1 Nord,319,2.13,0.61,0.71,16
+Høyteknologisenteret,Fløen Bybanestopp,317,1.72,0.91,0.19,18
+Festplassen,Nykirken,313,1.15,0.17,1.95,12
+Torgallmenningen,Bergen jernbanestasjon,312,0.94,0.08,2.37,5
+Florida Bybanestopp,Studentboligene,312,1.37,0.25,2.24,13
+Akvariet,Bergen jernbanestasjon,311,2.1,0.34,1.72,10
+Thormøhlens gate,Busstasjonen 1 Nord,309,1.63,0.37,1.05,20
+Nedre Korskirkeallmenning,Høyteknologisenteret,308,1.84,0.5,1.01,14
+Thormøhlens gate,St. Jakobs Plass,307,1.24,0.39,0.68,19
+Sandvikstorget,Torget,307,1.69,0.48,1.58,51
+Danmarksplass,Damsgårdsveien 71,305,1.21,0.52,1.01,9
+Studentboligene,Nygårdsporten,304,1.57,0.29,2.14,19
+Florida Bybanestopp,Solheimsviken,304,0.71,0.94,0.19,9
+Krohnviken,Florida Bybanestopp,304,1.19,0.59,0.41,8
+Kong Oscars gate,Dreggsallmenningen Sør,303,1.1,0.09,1.55,11
+Permanenten,Nykirken,302,1.19,0.17,1.69,18
+Allehelgens plass,Dreggsallmenningen Nord,301,1.37,0.15,1.43,14
+Moxy Hotellet,Busstasjonen 1 Nord,299,2.4,0.62,0.67,20
+Florida Bybanestopp,Damsgårdsveien,299,1.13,0.34,0.66,10
+Neumanns gate,St. Jakobs Plass,297,1.03,0.39,1.6,1
+Busstasjonen 1 Nord,Torgallmenningen,296,1.28,0.06,2.29,9
+Nøstetorget,Damsgårdsveien 2,296,2.45,0.33,1.04,38
+Kronstad bybanestopp,Bergen jernbanestasjon,295,2.87,0.81,0.51,41
+Krohnviken,Grieghallen,293,1.99,0.65,0.46,15
+Thormøhlens gate,Studentboligene,293,2.05,0.16,1.82,24
+Møllendalsplass,Festplassen,293,2.42,0.79,0.32,9
+Østre Murallmenningen nedre,Bergen jernbanestasjon,293,1.01,0.0,2.45,5
+Sandviken Brygge,Nedre Korskirkeallmenning,293,2.51,0.48,1.55,59
+Torget,Skutevikstorget,292,0.92,0.07,1.92,25
+St. Jakobs Plass,Neumanns gate,292,1.03,0.39,1.6,8
+Busstasjonen 1 Nord,Studentboligene,288,2.07,0.61,0.91,13
+Nykirken,Nedre Korskirkeallmenning,287,1.13,0.18,1.9,7
+C. Sundts gate,Permanenten,287,1.63,0.28,1.49,19
+Bergen jernbanestasjon,Akvariet,287,2.1,0.34,1.72,20
+Høyteknologisenteret,Busstasjonen 1 Nord,284,1.08,0.56,1.22,10
+Kronstad bybanestopp,Kristianborg bybanestopp,282,1.89,1.0,0.0,8
+Torgallmenningen,Høyteknologisenteret,281,1.88,0.51,0.76,16
+AdO arena,Thormøhlens gate,281,1.4,0.39,0.62,18
+Busstasjonen 1 Nord,AdO arena,280,0.9,0.51,0.96,3
+Moxy Hotellet,Festplassen,280,2.69,0.67,0.42,19
+Torgallmenningen,Busstasjonen 1 Nord,278,1.28,0.06,2.29,5
+Solheimsgaten (ved Extra),Damsgårdsveien,277,1.4,0.44,0.96,12
+Nygårdsporten,Festplassen,276,1.07,0.69,0.45,1
+Frydenbø Marina,Brann Stadion,276,3.91,0.37,1.37,47
+Nykirken,Nygårdsporten,276,2.19,0.43,1.04,20
+Thormøhlens gate,Møllendalsplass,274,2.48,0.64,0.41,21
+Dreggsallmenningen Nord,C. Sundts gate,274,2.04,0.25,1.74,22
+Kronstad bybanestopp,Stenersen,273,3.22,0.93,0.07,40
+Bergen jernbanestasjon,Kronstad bybanestopp,273,2.87,0.81,0.51,61
+Damsgårdsveien 2,Grieghallen,272,1.94,0.68,0.43,15
+Fløen Bybanestopp,Florida Bybanestopp,272,1.6,0.97,0.03,10
+Damsgårdsveien 71,Thormøhlens gate,272,0.8,0.48,1.09,9
+Torget,Gågaten,271,1.02,0.02,2.23,10
+St. Jakobs Plass,Krohnviken,271,1.74,0.68,0.37,14
+Krohnviken,Nygårdsporten,270,1.39,0.63,0.44,15
+Dreggsallmenningen Nord,Jonsvollkvartalet,270,1.44,0.13,1.77,20
+Frydenbø Marina,Krohnviken,269,1.43,0.27,0.73,8
+Kronstad bybanestopp,Fløen Bybanestopp,269,1.13,1.0,0.0,34
+Fløen Bybanestopp,AdO arena,268,1.16,0.88,0.12,4
+Gulating,Comfort Hotel Bergen,266,0.99,0.07,2.16,9
+Møllendalsplass,Damsgårdsveien 2,266,2.93,0.79,0.26,21
+Frydenbø Marina,Laksevåg v/Kirkebukten,265,0.64,0.0,1.0,4
+Busstasjonen 1 Nord,Krohnviken,263,2.13,0.61,0.71,15
+Torgallmenningen,Sandvikstorget,263,2.21,0.4,1.62,54
+Østre Murallmenningen nedre,Solheimsviken,263,2.62,0.6,0.62,28
+St. Jakobs Plass,Damsgårdsveien 71,262,1.43,0.61,0.45,17
+Florida Bybanestopp,Fløen Bybanestopp,262,1.6,0.97,0.03,15
+Torgallmenningen,Damsgårdsveien 2,262,2.47,0.35,0.96,38
+Torgallmenningen,Dreggsallmenningen Nord,261,1.12,0.12,1.83,15
+Nykirkekaien,Småstrandgaten,261,0.86,0.0,2.37,5
+Solheimsviken,Busstasjonen 1 Nord,260,1.68,0.76,0.66,16
+Østre Murallmenningen nedre,St. Jakobs Plass,259,1.44,0.31,1.03,10
+Høyteknologisenteret,Ole Vigs gate,258,1.15,0.0,1.61,28
+Solheimsgaten (ved Extra),Stenersen,258,2.05,0.87,0.14,15
+Kronstad bybanestopp,Florida Bybanestopp,258,2.08,0.61,1.49,14
+Lars Hilles,Torgallmenningen,258,1.12,0.25,1.06,9
+Damsgårdsveien 71,Solheimsviken,257,1.14,0.56,1.07,16
+Comfort Hotel Bergen,Gågaten,257,0.26,0.19,0.83,3
+Hansaparken,Fløen Bybanestopp,257,0.86,0.24,0.76,19
+Fløen Bybanestopp,Moxy Hotellet,257,3.04,0.8,0.2,17
+Bergen jernbanestasjon,Jonsvollkvartalet,256,1.14,0.0,2.19,10
+Torgallmenningen,AdO arena,256,2.13,0.56,0.56,9
+Bergen jernbanestasjon,Gågaten,255,1.48,0.02,2.33,11
+Frydenbø Marina,Damsgårdsveien,254,0.64,0.0,1.0,4
+Damsgårdsallmenningen,Solheimsviken,253,2.72,0.23,1.03,28
+Gulating,Fløen Bybanestopp,252,2.34,0.81,0.35,14
+St. Jakobs Plass,C. Sundts gate,252,2.35,0.38,1.16,21
+Krohnviken,Frydenbø Marina,251,1.43,0.27,0.73,13
+Moxy Hotellet,Florida Bybanestopp,251,1.45,0.61,0.39,12
+Verftet,Torgallmenningen,251,1.07,0.05,1.35,20
+Nykirkekaien,Torget,250,0.93,0.0,2.65,4
+Jonsvollkvartalet,Verftet,250,0.74,0.0,1.16,12
+Bergen jernbanestasjon,Torgallmenningen,250,0.94,0.08,2.37,6
+Solheimsgaten (ved Extra),Damsgårdsveien 71,249,1.14,0.54,0.96,10
+Kronstad bybanestopp,Gulating,248,3.45,0.87,0.23,41
+Studentboligene,Thormøhlens gate,248,2.05,0.16,1.82,24
+St. Jakobs Plass,Thormøhlens gate,248,1.24,0.39,0.68,21
+Verftet,St. Jakobs Plass,247,1.89,0.21,1.48,16
+Grieghallen,Krohnviken,247,1.99,0.65,0.46,14
+Sandviken Brygge,Skur 11,247,2.24,0.54,1.55,57
+Nedre Korskirkeallmenning,Akvariet,247,1.76,0.4,1.41,21
+Tollbodalmenningen,Østre Murallmenningen nedre,247,0.87,0.54,1.29,10
+Comfort Hotel Bergen,Bergen jernbanestasjon,247,1.35,0.05,2.44,7
+Høyteknologisenteret,Festplassen,246,1.37,0.67,0.62,10
+Høyteknologisenteret,Solheimsgaten (ved Extra),246,1.02,0.83,0.33,19
+Moxy Hotellet,Nygårdsporten,246,1.65,0.64,0.42,18
+Damsgårdsveien 2,Solheimsgaten (ved Extra),245,0.64,0.32,1.58,15
+Bergen jernbanestasjon,C. Sundts gate,245,1.91,0.24,1.93,14
+Skutevikstorget,Sandviken Brygge,245,1.42,0.82,1.35,34
+Solheimsgaten (ved Extra),Florida Bybanestopp,245,0.9,0.94,0.06,6
+Studentboligene,Høyteknologisenteret,244,1.5,0.23,2.25,13
+Nykirken,Bergen Jernbanestasjon II,243,1.48,0.24,2.25,11
+Solheimsgaten (ved Extra),Festplassen,242,2.16,0.82,0.25,15
+Thormøhlens gate,Solheimsviken,241,1.38,0.46,0.6,20
+Nøstetorget,Florida Bybanestopp,241,1.88,0.46,1.27,18
+Krohnviken,Stenersen,241,2.31,0.7,0.34,15
+Gulating,Nykirkekaien,240,1.03,0.0,2.41,5
+Jonsvollkvartalet,Lars Hilles,240,1.03,0.18,2.09,6
+Sandvikstorget,Torgallmenningen,240,2.21,0.4,1.62,58
+C. Sundts gate,Dreggsallmenningen Sør,239,2.15,0.24,1.76,24
+Bergen jernbanestasjon,Neumanns gate,239,0.96,0.09,2.74,7
+Kong Oscars gate,St. Jakobs Plass,238,0.99,0.43,1.54,3
+C. Sundts gate,Nykirkekaien,238,0.43,0.0,2.64,1
+Nedre Korskirkeallmenning,Lars Hilles,237,1.08,0.21,1.51,4

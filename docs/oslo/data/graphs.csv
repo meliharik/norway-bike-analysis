@@ -1,0 +1,261 @@
+from,to,rides,km,cycle_lane_share,traffic_stress,climb_m
+Jernbanetorget,Vippetangen vest,1112,1.27,0.62,1.75,3
+Frognerstranda,Tjuvholmen,1072,4.04,0.58,1.08,37
+Kværnerbyen,Bjørvika,1033,1.94,0.61,1.8,9
+Tjuvholmen,Frognerstranda,1005,4.04,0.58,1.08,36
+Lakkegata,Vaterlandsparken,970,1.15,0.23,1.03,10
+Olaf Ryes plass,Kirkeristen,910,1.47,0.42,0.62,11
+Aker Brygge 3 mot Fergene,Saga Kino,900,0.51,0.07,1.25,7
+Frognerstranda,Filipstadveien,860,3.9,0.6,1.08,36
+Tøyen skole,Jens Bjelkes Gate,843,1.17,0.69,1.08,8
+Olaf Ryes plass,Torggata,828,0.92,0.69,0.32,5
+Helga Helgesens plass,Torggata,804,1.06,0.6,0.46,6
+Norsk Folkemuseum,Maritimt Museum,802,1.5,0.0,1.44,12
+Kirkeristen,Olaf Ryes plass,801,1.47,0.42,0.62,18
+Jens Bjelkes Gate,The Hub,790,1.25,0.38,1.13,3
+Rostockgata,Kværnerbyen,754,1.61,0.57,1.75,24
+Saga Kino,Tjuvholmen,738,1.15,0.61,0.59,5
+Jens Bjelkes Gate,Botanisk Hage sør,725,0.57,0.83,1.57,5
+Dyvekes bru,Bjørvika,706,0.89,0.87,1.02,1
+Botanisk Hage sør,Jens Bjelkes Gate,703,0.57,0.83,1.57,1
+Helga Helgesens plass,The Hub,702,0.94,0.83,0.27,2
+Vippetangen vest,Sjøsiden,689,1.01,0.99,1.91,3
+Torggata,Olaf Ryes plass,685,0.92,0.69,0.32,13
+Jens Bjelkes Gate,Vaterlandsparken,682,0.9,0.3,1.38,3
+Schous plass trikkestopp,Botanisk Hage sør,669,1.02,0.79,0.78,6
+Bjørvika,Kværnerbyen,661,1.94,0.61,1.8,26
+Saga Kino,Aker Brygge 3 mot Fergene,653,0.51,0.07,1.25,0
+Maritimt Museum,Norsk Folkemuseum,648,1.5,0.0,1.44,26
+Botanisk Hage sør,Schous plass,644,0.85,0.86,0.83,4
+Sommerfrydhagen,Helga Helgesens plass,630,0.75,0.73,0.27,1
+Fred Olsens gate,Vippetangen vest,627,1.13,0.68,1.72,3
+Tøyen skole,Botanisk Hage sør,626,0.65,0.58,0.66,7
+Alexander Kiellands Plass,Torggata,624,1.52,0.64,1.13,6
+Tøyen skole,Sommerfrydhagen,619,1.18,0.38,0.66,18
+Vippetangen vest,Skippergata,604,1.16,0.98,1.27,3
+Filipstadveien,Frognerstranda,600,3.9,0.6,1.08,35
+Sommerfrydhagen,Tøyen skole,591,1.18,0.38,0.66,19
+AHO,The Hub,589,1.59,0.48,1.02,9
+Kirkeristen,Torggata,578,0.58,0.0,1.1,5
+Ringnes Park,Alexander Kiellands Plass,578,0.48,0.0,2.0,6
+Sukkerbiten,Paléhaven,574,1.54,0.44,2.89,6
+Torggata,The Hub,567,0.54,0.0,1.06,1
+Jernbanetorget,Sukkerbiten,564,1.75,0.32,2.64,3
+Frogner Stadion,Skøyen,557,2.25,0.28,0.73,9
+Torggata,Kirkeristen,552,0.58,0.0,1.1,6
+Sofienbergparken nord,Tøyen skole,552,1.41,0.51,0.49,18
+Marcus Thranes gate,Torggata,547,2.16,0.76,0.25,8
+Sukkerbiten,Sjøsiden,547,1.49,0.5,2.93,5
+Kværnerbyen,Paléhaven,546,2.36,0.64,1.76,10
+Olaf Ryes plass,The Hub,545,1.43,0.43,0.6,6
+Kirkeristen,Helga Helgesens plass,543,1.2,0.65,0.52,2
+Alexander Kiellands Plass,Fredensborg,542,0.9,0.83,1.22,8
+Torggata,Helga Helgesens plass,540,1.06,0.6,0.46,1
+Sommerfrydhagen,Jens Bjelkes Gate,525,1.1,0.42,1.3,4
+Ringnes Park,Olaf Ryes plass,522,0.8,0.78,0.24,0
+Paléhaven,Sukkerbiten,519,1.54,0.44,2.89,3
+Fagerheimgata,Torggata,516,1.91,0.84,0.48,5
+Tøyen skole,Schous plass,514,1.45,0.74,0.76,10
+Jens Bjelkes Gate,Kirkeristen,512,1.25,0.01,1.73,8
+Ringnes Park,Torggata,511,1.62,0.74,0.27,5
+Sjøsiden,Vippetangen vest,504,1.01,0.99,1.91,4
+Alexander Kiellands Plass,Ringnes Park,503,0.48,0.0,2.0,11
+The Hub,Helga Helgesens plass,503,0.94,0.83,0.27,2
+Tøyen skole,Tøyenbekken,500,1.25,0.34,0.76,7
+Schous plass,Torggata,499,0.83,0.69,0.32,5
+Jess Carlsens gate,Helga Helgesens plass,499,1.37,0.46,0.59,1
+Alexander Kiellands Plass,The Hub,496,1.96,0.52,1.09,10
+Helga Helgesens plass,Vaterlandsparken,492,0.57,1.0,0.12,2
+Oslo Hospital,Bjørvika,489,1.12,0.62,1.32,3
+Schous plass,The Hub,488,1.27,0.44,0.82,3
+Alexander Kiellands Plass,Kirkeristen,488,2.0,0.51,1.1,14
+Helga Helgesens plass,Kirkeristen,487,1.2,0.65,0.52,8
+Kirkeristen,Jens Bjelkes Gate,487,1.25,0.01,1.73,10
+Fagerheimgata,Kirkeristen,486,2.46,0.64,0.62,11
+Carl Berners plass sør,Tøyen skole,485,1.43,0.51,1.03,8
+Sommerfrydhagen,Vaterlandsparken,483,1.29,0.85,0.21,3
+The Hub,Jens Bjelkes Gate,481,1.25,0.38,1.13,10
+Fredensborg,Alexander Kiellands Plass,478,0.9,0.83,1.22,19
+Sommerfrydhagen,The Hub,478,1.67,0.79,0.27,3
+Sofienbergparken nord,Torggata,475,1.38,0.59,0.59,5
+Helga Helgesens plass,Munkegata,475,0.48,0.88,0.24,5
+The Hub,Olaf Ryes plass,475,1.43,0.43,0.6,19
+Ringnes Park,Tøyen skole,470,2.25,0.59,0.47,20
+Vippetangen vest,Jernbanetorget,468,1.27,0.62,1.75,3
+Jess Carlsens gate,Tøyenbekken,466,1.3,0.33,0.72,0
+Akerselvallmenningen,Aker Brygge 2 mot Rådhusplassen,461,1.69,0.52,0.87,12
+Jens Bjelkes Gate,Tøyen skole,458,1.17,0.69,1.08,24
+Hoff terrasse holdeplass,Skøyen Stasjon,458,0.7,0.82,0.25,1
+Tøyen skole,Helga Helgesens plass,457,1.07,0.38,0.73,8
+Munkegata,Helga Helgesens plass,457,0.48,0.88,0.24,1
+Tøyen skole,Sofienbergparken nord,455,1.41,0.51,0.49,15
+AHO,Torggata,452,1.14,0.61,1.03,6
+Aker Brygge 3 mot Fergene,Akerselvallmenningen,450,1.75,0.5,0.88,12
+Sommerfrydhagen,Olaf Ryes plass,448,1.84,0.63,0.75,11
+Sotahjørnet,Bjørvika,447,2.28,0.93,0.81,1
+Sofienberggata,The Hub,445,1.65,0.28,1.18,3
+Sommerfrydhagen,Tøyenbekken,444,1.08,0.7,0.3,1
+Birkelunden,Helga Helgesens plass,442,1.79,0.73,0.79,1
+Oslo Handelsgymnasium,Skillebekk,440,0.7,0.0,2.47,5
+Marcus Thranes gate,Ringnes Park,437,0.59,0.74,0.29,3
+Saga Kino,Vippetangen vest,435,1.49,0.28,0.88,10
+Marcus Thranes gate,Olaf Ryes plass,435,1.33,0.79,0.21,3
+Tøyen skole,Torggata,435,1.96,0.43,0.66,13
+Tjuvholmen,Saga Kino,434,1.15,0.61,0.59,11
+Jordalgata,Helga Helgesens plass,433,1.08,0.83,0.52,0
+Olaf Ryes plass,Aker Brygge 1 mot Nasjonalmuseet,433,2.63,0.32,0.69,16
+Kværnerbyen,Sjøsiden,430,2.24,0.68,1.75,10
+Jakob kirke,Olaf Ryes plass,430,0.62,0.7,0.3,11
+Hoff terrasse holdeplass,Skøyen,429,0.71,0.83,0.46,0
+Vaterlandsparken,Helga Helgesens plass,428,0.57,1.0,0.12,1
+Tøyen skole,Botanisk hage sør-vest,428,1.0,0.6,1.15,8
+Botanisk Hage sør,Olaf Ryes plass,427,1.3,0.89,0.63,8
+Sukkerbiten,Bjørvika,421,1.79,0.55,2.67,8
+Thomas Heftyes plass,Fram-gården,421,0.76,1.0,1.0,6
+Sofienbergparken nordvest,Helga Helgesens plass,421,1.68,0.7,0.78,1
+Alexander Kiellands Plass,Olaf Ryes plass,418,1.04,0.42,0.91,8
+Tøyen skole,The Hub,414,1.84,0.54,0.58,9
+Aker Brygge 2 mot Rådhusplassen,Akerselvallmenningen,410,1.69,0.52,0.87,12
+Birkelunden,Botanisk Hage sør,409,1.42,0.91,0.92,5
+Jernbanetorget,Olaf Ryes plass,409,1.51,0.42,0.62,20
+Sotahjørnet,Ensjø T-bane,408,0.41,0.87,1.12,4
+Botanisk Hage sør,Schous plass trikkestopp,406,1.02,0.79,0.78,5
+Rostockgata,Oslo Hospital,405,0.78,0.56,0.99,11
+Saga Kino,Aker Brygge 1 mot Nasjonalmuseet,405,0.48,0.0,1.34,0
+Ensjø T-bane,Sotahjørnet,403,0.41,0.87,1.12,4
+Fagerheimgata,Bankplassen,400,3.04,0.62,0.61,12
+Kværnerbyen,Rostockgata,400,1.61,0.57,1.75,8
+Schous plass,Kirkeristen,398,1.39,0.4,0.64,11
+Gunerius,Helga Helgesens plass,398,0.84,0.73,0.37,1
+Leirfallsgata,Kirkeristen,397,1.1,0.23,0.83,11
+Sommerfrydhagen,Torggata,397,1.79,0.66,0.38,7
+Marcus Thranes gate,Tøyen skole,396,2.79,0.63,0.41,23
+AHO,Kirkeristen,396,1.63,0.46,1.03,14
+Kværnerbyen,Trelastgata,395,1.61,0.49,1.99,8
+Kirkeristen,Alexander Kiellands Plass,395,2.0,0.51,1.1,36
+Aker Brygge 2 mot Rådhusplassen,Sukkerbiten,392,2.08,0.21,2.06,12
+Jakob kirke,Kirkeristen,392,1.19,0.17,0.88,13
+Jens Bjelkes Gate,Sommerfrydhagen,392,1.1,0.42,1.3,19
+Galgeberg,Kværnerbyen,392,0.78,0.12,2.98,2
+Galgeberg,Bjørvika,391,1.51,0.84,1.11,1
+Grønlands torg,Munkegata,390,1.2,0.69,0.37,8
+Olav Kyrres plass,Skøyen,389,1.27,0.7,1.52,5
+The Hub,Torggata,388,0.54,0.0,1.06,6
+Hydroparken,Skillebekk,387,0.36,0.0,3.0,0
+Torggata,Alexander Kiellands Plass,387,1.52,0.64,1.13,29
+Saga Kino,Frognerstranda,387,4.23,0.58,1.33,33
+Sukkerbiten,Jernbanetorget,386,1.75,0.32,2.64,6
+Tjuvholmen,Karenslyst allé,385,2.93,0.33,1.64,34
+Lille Grensen,Aker Brygge 2 mot Rådhusplassen,384,0.91,0.24,0.76,1
+Aker Brygge 3 mot Fergene,Sentrum Scene,383,1.67,0.13,0.92,18
+Jess Carlsens gate,The Hub,382,0.92,0.2,0.86,6
+Marcus Thranes gate,Chr. Michelsens Gate,382,1.05,0.91,0.76,7
+Aker Brygge 2 mot Rådhusplassen,Saga Kino,381,0.45,0.08,1.29,7
+Sommerfrydhagen,Schous plass,379,1.39,0.52,0.91,7
+Ensjø T-bane,Trelastgata,378,2.34,0.88,0.84,4
+The Hub,AHO,378,1.59,0.48,1.02,27
+Frognerstranda,Saga Kino,377,4.23,0.58,1.33,39
+Gunerius,Jens Bjelkes Gate,376,0.82,0.01,1.98,9
+Birkelunden,Torggata,374,1.43,0.81,0.61,5
+Olaf Ryes plass,Botanisk Hage sør,373,1.3,0.89,0.63,6
+Ringnes Park,Carl Berners plass sør,372,1.17,0.06,1.42,14
+Marcus Thranes gate,Alexander Kiellands Plass,371,0.8,0.22,0.82,8
+Munkegata,Grønlands torg,366,1.2,0.69,0.37,3
+Olaf Ryes plass,Jernbanetorget,366,1.51,0.42,0.62,6
+Jens Bjelkes Gate,Aker Brygge 1 mot Nasjonalmuseet,366,2.62,0.21,1.16,16
+Sofienbergparken nordvest,Torggata,365,1.32,0.79,0.58,5
+Sukkerbiten,Aker Brygge 2 mot Rådhusplassen,364,2.08,0.21,2.06,13
+AHO,Bankplassen,363,2.16,0.49,0.88,12
+Sofienbergparken nordvest,The Hub,361,1.76,0.58,0.87,4
+Torggata,AHO,359,1.14,0.61,1.03,18
+Olaf Ryes plass,Helga Helgesens plass,356,1.67,0.7,0.56,1
+Sukkerbiten,Fred Olsens gate,356,1.61,0.34,2.68,5
+Bislett Stadion,Alexander Kiellands Plass,355,1.5,0.32,1.18,14
+Helga Helgesens plass,Sentrum Scene,355,1.06,0.6,0.58,6
+Vår Frelsers gravlund,Lille Grensen,355,0.68,0.55,0.77,0
+Sjøsiden,Sukkerbiten,355,1.49,0.5,2.93,4
+Schous plass trikkestopp,The Hub,353,1.26,0.37,0.89,3
+Vippetangen vest,Aker Brygge 2 mot Rådhusplassen,353,1.16,0.19,0.89,9
+Helga Helgesens plass,Sommerfrydhagen,353,0.75,0.73,0.27,23
+BI Nydalen,Ringnes Park,353,2.99,0.92,0.12,13
+Fagerheimgata,The Hub,350,2.34,0.67,0.72,3
+Gimle Kino,Fram-gården,348,0.47,1.0,1.0,0
+Torggata,Vaterlandsparken,347,0.54,0.18,0.82,0
+Aker Brygge 1 mot Nasjonalmuseet,Saga Kino,346,0.48,0.0,1.34,7
+St. Hanshaugen,Alexander Kiellands Plass,346,0.83,0.59,0.84,1
+Huitfeldts gate,Skøyen,345,2.93,0.68,1.42,31
+Sukkerbiten,Akerselvallmenningen,345,1.68,0.56,2.62,6
+Kirkeristen,Aker Brygge 1 mot Nasjonalmuseet,342,1.37,0.39,0.64,7
+Aker Brygge 2 mot Rådhusplassen,Vippetangen vest,342,1.16,0.19,0.89,11
+Torggata,Ringnes Park,341,1.62,0.74,0.27,33
+Sofienbergparken nord,Tøyenbekken,341,1.83,0.44,0.88,0
+Vaterlandsparken,Lakkegata,340,1.15,0.23,1.03,11
+Helga Helgesens plass,Olaf Ryes plass,340,1.67,0.7,0.56,15
+Ringnes Park,The Hub,340,2.14,0.56,0.47,7
+Akerselvallmenningen,Aker Brygge 3 mot Fergene,339,1.75,0.5,0.88,12
+Tøyen skole,Olaf Ryes plass,338,1.9,0.79,0.64,15
+Leirfallsgata,The Hub,337,1.06,0.24,0.8,6
+Alexander Kiellands Plass,Elgsletta,337,1.87,0.44,1.97,6
+Oslo Hospital,Helga Helgesens plass,337,1.07,0.4,1.16,4
+Rostockgata,Dyvekes bru,335,0.56,0.93,0.36,13
+Birkelunden,The Hub,335,1.87,0.61,0.88,3
+Huk 2,Filipstadveien,332,5.06,0.21,1.62,61
+Sommerfrydhagen,Kirkeristen,332,1.93,0.68,0.42,9
+Birkelunden,Kirkeristen,332,1.99,0.58,0.75,11
+Torggata,Sommerfrydhagen,332,1.79,0.66,0.38,24
+Olaf Ryes plass,Sofienberggata,332,0.75,0.08,0.92,9
+Vår Frelsers gravlund,Alexander Kiellands Plass,332,1.34,0.75,0.91,18
+Helga Helgesens plass,Brugata,331,0.56,1.0,0.12,2
+Jess Carlsens gate,Botanisk Hage sør,330,1.58,0.45,1.02,14
+Bjølsendumpa,Ringnes Park,328,1.7,0.92,0.11,4
+Stjerneplassen,Vippetangen vest,327,1.4,0.9,1.14,3
+Ringnes Park,Kirkeristen,327,2.18,0.55,0.49,11
+Kirkeristen,Leirfallsgata,327,1.1,0.23,0.83,11
+Akerselvallmenningen,Aker Brygge 1 mot Nasjonalmuseet,326,1.78,0.49,0.88,12
+Skillebekk,Frognerstranda,326,3.12,0.45,1.51,16
+Schous plass,Botanisk Hage sør,326,0.85,0.86,0.83,6
+Aker Brygge 3 mot Fergene,Helga Helgesens plass,325,2.55,0.58,0.46,13
+Tøyen skole,Kirkeristen,325,2.1,0.47,0.68,15
+Frogner Stadion,Frogner plass,324,0.82,0.94,1.78,0
+Helga Helgesens plass,Gunerius,323,0.84,0.73,0.37,3
+Birkelunden,Tøyen skole,323,1.82,0.62,0.45,20
+Bentsebrugata,Ringnes Park,321,1.45,0.88,0.18,4
+Skillebekk,Filipstadveien,320,0.79,0.52,0.62,5
+Norsk Folkemuseum,Huk 1,320,1.54,0.0,1.23,11
+Bjølsen Studentby,Torggata,320,3.56,0.7,0.48,9
+Grønlands torg,Torggata,320,0.96,0.23,0.83,6
+Fagerheimgata,Helga Helgesens plass,319,2.26,0.77,0.64,1
+Kirkeristen,Schous plass,319,1.39,0.4,0.64,14
+Botanisk Hage sør,The Hub,319,1.28,0.51,0.6,3
+Aker Brygge 3 mot Fergene,Bjørvika,318,1.85,0.5,1.05,14
+Tøyen skole,Sukkerbiten,318,3.71,0.55,1.34,12
+Bjerregaards gate,Torggata,317,1.47,0.52,1.0,6
+Fagerheimgata,Tøyen skole,317,1.95,0.31,0.69,18
+Bislettgata,Alexander Kiellands Plass,317,1.21,0.4,1.19,11
+Helga Helgesens plass,Sofienbergparken nordvest,317,1.68,0.7,0.78,20
+Botanisk Hage sør,Torggata,316,1.39,0.35,0.72,7
+Aker Brygge 3 mot Fergene,Bankplassen,316,1.0,0.36,0.64,10
+Kværnerbyen,Helga Helgesens plass,316,1.73,0.4,1.65,10
+Olaf Ryes plass,Bankplassen,316,2.06,0.44,0.61,12
+Skøyen,Norsk Folkemuseum,315,2.09,0.23,0.89,35
+Aker Brygge 3 mot Fergene,Kirkeristen,315,1.35,0.4,0.64,15
+Ringnes Park,Sofienbergparken sør,314,0.84,0.67,0.77,0
+Jens Bjelkes Gate,Torggata,314,0.94,0.22,1.08,8
+Lakkegata,Tøyenbekken,314,1.61,0.37,0.85,10
+Professor Aschehougs plass,Helga Helgesens plass,313,1.63,0.48,0.73,5
+Bentsebrugata,Torggata,313,3.02,0.82,0.2,9
+Norsk Folkemuseum,Huk 2,312,1.55,0.0,1.23,11
+Akerselvallmenningen,Lakkegata,311,2.22,0.39,0.8,17
+AHO,Tøyenbekken,311,2.04,0.55,0.84,6
+Alexander Kiellands Plass,Jess Carlsens gate,311,1.32,0.64,1.24,5
+Ruseløkkgården,Bjørvika,310,2.06,0.53,1.12,13
+Sofienbergparken nord,Kirkeristen,310,1.94,0.42,0.74,11
+Olaf Ryes plass,Jakob kirke,309,0.62,0.7,0.3,5
+Kirkeristen,Botanisk Hage sør,309,1.54,0.42,0.74,14
+Jakob kirke,The Hub,309,1.15,0.18,0.86,8
+Sofienberggata,Olaf Ryes plass,308,0.75,0.08,0.92,0
+Vulkan,Torggata,307,0.84,0.46,1.07,5
+Fagerheimgata,Olaf Ryes plass,307,1.12,0.84,0.27,0
+Domus Athletica,Sognsveien,307,0.97,0.85,0.24,6
+Botanisk Hage sør,Jakob kirke,306,1.2,0.45,1.17,10
+Carl Berners plass nord,Tøyen skole,306,1.68,0.49,1.27,8

@@ -8,6 +8,7 @@ python -m pip install -r requirements.txt
 
 python -m bikelab.sources norway data
 python -m bikelab.run oslo bergen trondheim --data data --context nordic-bikes/context --out results
+# results/spring_*.json, the same forecast in early summer, is made in nordic-bikes
 
 python nordic-bikes/site/make/city.py oslo bergen trondheim --data data --context nordic-bikes/context --results results
 python nordic-bikes/site/make/compare.py norway --results results

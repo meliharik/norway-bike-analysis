@@ -18,7 +18,8 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 * **17 May.** The collapse on the national day is not a habit. The stands are locked until the afternoon.
 * **Hills.** Bikes roll down and stay there. In Bergen every ten metres of height cost a stand eight points of its balance. On a workday 589 bikes in Oslo stand somewhere else at two in the afternoon than at five in the morning.
 * **Prediction.** Among five guesses for where a bike is going, the right stand is there in 38 percent of the rides in Bergen, 29 in Trondheim and 19 in Oslo. Plain habit does almost all of that work.
-* **Forecast.** Hour by hour and up to a day ahead, a trained model explains 32 to 45 percent of the change at single stands, where chance alone sets a ceiling of 44 to 58. Two graphs of stands and routes change the error by less than 0.4 percent.
+* **The clock tells what is around.** Sorted by their hours alone, the stands of each city fall into three kinds: offices, homes, and the town itself. In Oslo there are five times as many homes around the second kind as around the first.
+* **Forecast.** Hour by hour and up to a day ahead, a trained model explains 32 to 45 percent of the change at single stands, where chance alone sets a ceiling of 44 to 58. Two graphs of stands and routes take off half a percent of the error at most, in autumn and in early summer. That question belongs to my master's thesis and has [its own page](https://meliharik.github.io/nordic-bikes/thesis/), in plain words and in technical ones.
 
 ## What is in here
 

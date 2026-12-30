@@ -112,6 +112,8 @@ Nobody told the computer what is near a station. It only saw when bikes leave an
 > **How the groups were made**
 >
 > K means on the square root of each station's hourly shares: departures and arrivals on workdays, departures on weekends. Five groups were set by hand. The silhouette score prefers two, homes and offices, which is correct and dull. The names are mine, given after looking at the map.
+>
+> The page shows three kinds instead of five. Three is the largest number on which two halves of the weeks agree in all five cities, five shows more of the details.
 
 ### Shops help. Hills do not. Most of it stays a mystery
 
@@ -175,7 +177,7 @@ What the two graphs are, how they learn, and what they say about bike lanes is i
 
 A station with a history carries its streets inside its own numbers. A station that does not exist yet has only its surroundings. If bike lanes matter for forecasting, this is where it should show.
 
-In Oslo it does, a little: bike lanes and traffic around the stand add 2.6 points, likely between 0.4 and 4.9. The same numbers handed out at random add nothing. In Bergen the gain cannot be told from zero, and in Trondheim 75 stations are too few to learn from.
+In Oslo it does, a little: bike lanes and traffic around the stand add 3.7 points, likely between 1.0 and 6.4. The same numbers handed out at random add nothing. In Bergen the gain cannot be told from zero, and in Trondheim 75 stations are too few to learn from.
 
 ## How it was made
 
@@ -421,15 +423,53 @@ Reduction of the squared error, with the 95 percent range from drawing whole tes
 | station and route graph, against boosted trees | −0.87% (−1.64% to −0.14%) | +0.26% (−0.20% to +0.72%) | +0.44% (−0.11% to +0.99%) |
 | boosted trees, against usual level | +13.34% (+7.81% to +19.75%) | +6.16% (+3.30% to +9.53%) | +5.67% (+3.74% to +7.84%) |
 
+### The same contest in early summer: explained change
+
+Five weeks until the middle of June, Oslo until 2026-06-14, Bergen until 2026-06-14, Trondheim until 2026-06-14.
+
+|  | Oslo | Bergen | Trondheim |
+| --- | ---: | ---: | ---: |
+| same hour last week | −17.0% | −31.8% | −62.9% |
+| usual level | 33.0% | 29.9% | 14.3% |
+| usual level, scaled by the last day | 34.9% | 28.7% | 14.8% |
+| boosted trees | 41.3% | 35.3% | 20.6% |
+| network, no graph | 41.7% | 35.1% | 20.9% |
+| station graph | 41.7% | 35.4% | 21.3% |
+| station and route graph | 41.8% | 35.3% | 21.2% |
+| two graphs, streets hidden | 41.8% | 35.3% | 21.2% |
+| ceiling | 59.2% | 47.7% | 45.0% |
+
+Reduction of the squared error in early summer, with the 95 percent range from drawing whole test days again:
+
+|  | Oslo | Bergen | Trondheim |
+| --- | ---: | ---: | ---: |
+| station graph, against network, no graph | 0.00% (−0.47% to +0.44%) | +0.49% (+0.20% to +0.78%) | +0.52% (+0.20% to +0.84%) |
+| station and route graph, against station graph | +0.18% (+0.06% to +0.30%) | −0.11% (−0.31% to +0.07%) | −0.15% (−0.37% to +0.04%) |
+| station and route graph, against network, no graph | +0.18% (−0.27% to +0.59%) | +0.38% (+0.06% to +0.66%) | +0.36% (+0.01% to +0.71%) |
+| station and route graph, against two graphs, streets hidden | 0.00% (0.00% to 0.00%) | +0.01% (0.00% to +0.01%) | 0.00% (−0.01% to +0.02%) |
+| station and route graph, against boosted trees | +0.85% (−0.26% to +1.85%) | +0.12% (−0.46% to +0.68%) | +0.82% (+0.14% to +1.58%) |
+| boosted trees, against usual level | +12.32% (+8.89% to +15.70%) | +7.66% (+3.90% to +12.56%) | +7.35% (+5.17% to +9.69%) |
+
+### What each piece of knowledge adds, one day ahead
+
+Points of explained change on top of the line before. In brackets the 95 percent range of the squared error that it removes.
+
+|  | Oslo | Bergen | Trondheim |
+| --- | ---: | ---: | ---: |
+| the habit alone explains | 37.5% | 32.0% | 27.3% |
+| the last hours and days | +3.7 (+3.1% to +9.1%) | +0.4 (−2.5% to +3.7%) | +0.6 (−1.1% to +2.6%) |
+| the calendar | +0.6 (+0.4% to +1.6%) | 0.0 (−0.6% to +0.5%) | +0.2 (−0.7% to +1.3%) |
+| the weather | +2.9 (+1.7% to +9.8%) | +2.9 (+2.3% to +6.6%) | +1.9 (+1.2% to +4.3%) |
+| what is around | 0.0 (−0.4% to +0.5%) | −0.2 (−0.5% to 0.0%) | +0.3 (0.0% to +0.8%) |
+
 ### How well can a stand without a past be guessed?
 
 Explained difference between stands the model has never seen, as one kind of knowledge after another is added.
 
 |  | Oslo | Bergen | Trondheim |
 | --- | ---: | ---: | ---: |
-| place in the city | 22.3% | 28.3% | 15.3% |
-| what is around | 33.3% | 42.2% | 20.4% |
-| how busy the neighbours are | 34.9% | 19.6% | 13.2% |
-| the streets | 37.5% | 21.3% | 10.4% |
-| the streets, shuffled | 34.5% | 20.2% | 13.0% |
-| added by the streets, points | +2.6 (+0.4 to +4.9) | +1.3 (−0.4 to +3.0) | −2.6 (−4.3 to −1.1) |
+| place in the city | 22.5% | 28.6% | 16.0% |
+| what is around | 34.0% | 43.1% | 22.3% |
+| the streets | 37.6% | 43.6% | 19.3% |
+| the streets, shuffled | 33.3% | 42.8% | 21.4% |
+| added by the streets, points | +3.7 (+1.0 to +6.4) | +0.5 (−2.4 to +3.4) | −3.0 (−5.9 to −0.4) |
